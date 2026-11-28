@@ -11,7 +11,7 @@ Summary: A free rider's guide to all nine of Ohio's Windy 9 motorcycle routes - 
      style="font-size:1.05rem;padding:0.85rem 2rem;">
     Download the Free Guide
   </a>
-  <p style="margin:1rem 0 0;"><a href="/extra/route9-triple-nickel-card.pdf" style="color:rgba(255,255,255,0.88);text-decoration:underline;">Route 9 quick card</a></p>
+  <p style="margin:1rem 0 0;"><a href="/extra/route9-triple-nickel-card.pdf" style="color:rgba(255,255,255,0.88);text-decoration:underline;">The Triple Nickel quick card</a></p>
 </div>
 
 <!-- What's Inside -->
@@ -39,7 +39,7 @@ Summary: A free rider's guide to all nine of Ohio's Windy 9 motorcycle routes - 
 <section style="max-width:700px;margin:0 auto 3rem;">
   <h2>A Taste of What's Inside</h2>
 
-  <h3>Route 9 - The Triple Nickel</h3>
+  <h3>The Triple Nickel</h3>
   <p>State Route 555. My favorite road in Ohio. Relentless direction changes, tight decreasing-radius turns, and no tolerance for lazy riding. Serious riders know this road. Most of them have a story about the first time they rode it. Mine starts with full respect and ends with wanting to do it again.</p>
 
   <h3>Route 4 - Lazy Rivers</h3>
