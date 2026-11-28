@@ -25,8 +25,8 @@ Also in <a href="https://link.amazon/B06A0gsoZ" rel="sponsored nofollow">Kemi Mo
 
 **Tire and recovery**
 
-- <a href="https://link.amazon/B0cOV2dBO" rel="sponsored nofollow">Airmoto portable tire inflator</a> (affiliate link)
-- <a href="https://link.amazon/B06OpCH0L" rel="sponsored nofollow">BETOOLL tire repair kit</a> (affiliate link)
+- <a href="https://link.amazon/B00PK6LDw" rel="sponsored nofollow">Air compressor</a> (affiliate link)
+- <a href="https://link.amazon/B04JFcb9h" rel="sponsored nofollow">Tire repair kit</a> (affiliate link)
 - <a href="https://link.amazon/A03ckRPOH" rel="sponsored nofollow">Cargo net</a> (affiliate link)
 - <a href="https://link.amazon/B04SOe24z" rel="sponsored nofollow">Paracord</a> (affiliate link), 20-50 feet
 - <a href="https://link.amazon/B02iwY6ts" rel="sponsored nofollow">Emergency poncho</a> (affiliate link)
