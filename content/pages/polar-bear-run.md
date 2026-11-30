@@ -12,7 +12,7 @@ Friday, January 1, 2027. We meet at the Sheetz at 1555 Polaris Pkwy, Columbus, O
 
 **Meet time:** [TBD: meet time, due 12/6]
 
-**Lunch:** [TBD: lunch cost, pay-your-own or included, due 12/6]. Lunch is the plan. A short ride happens if the weather allows.
+**Lunch:** Lunch is at your own cost. Attendees will buy their own. Lunch is the plan. A short ride happens if the weather allows.
 
 **Lunch stop:** [TBD: lunch stop, decided by Christmas Day]. It is announced by email.
 
