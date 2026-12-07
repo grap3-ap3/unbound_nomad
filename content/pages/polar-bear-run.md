@@ -3,7 +3,7 @@ Date: 2026-11-30 09:00
 Author: The Unbound Nomad
 Category: Page
 Slug: polar-bear-run
-Status: draft
+Status: published
 Description: Polar Bear Run, Friday January 1, 2027, from Sheetz in Columbus, Ohio. Sign up to get the details by email.
 
 # Polar Bear Run
@@ -16,7 +16,7 @@ Friday, January 1, 2027. We meet at the Sheetz at 1555 Polaris Pkwy, Columbus, O
 
 **Lunch:** at your own cost. Lunch is the plan, and a short ride follows if the weather allows.
 
-**Lunch stop:** [TBD: lunch stop, decided by Christmas Day]. It is announced by email.
+**Lunch stop:** announced by email before the ride.
 
 <div class="un-embed-loading" data-watch=".ml-embedded form, .ml-embedded iframe">Loading the sign-up form…</div>
 <div class="ml-embedded" data-form="C6VnnI"></div>

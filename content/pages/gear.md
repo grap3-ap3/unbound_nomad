@@ -8,55 +8,52 @@ Description: The gear that stays on my bike and the mods I've made to it, from a
 
 *As an Amazon Associate I earn from qualifying purchases.*
 
-This is the gear that stays on my bike, and the mods I've made to it. I only list what I own and use. The mod links go straight to the maker. The saddlebag and antenna links go to Amazon, and each is marked "(affiliate link)": if you buy through one, I may earn a small commission at no extra cost to you.
+This is the gear that stays on my bike, and the mods I've made to it. I only list what I own and use. The mod links go straight to the maker. The saddlebag and antenna links go to Amazon, and each is marked "(Paid link, I earn a commission)": if you buy through one, I earn a small commission at no extra cost to you.
 
 ## In my saddlebags
 
-How I pack the Roadmaster in winter. Items marked (affiliate link) go to Amazon. Items with no link are things I already had, or built from other kits.
+How I pack the Roadmaster in winter. Items marked (Paid link, I earn a commission) go to Amazon. Items with no link are things I already had, or built from other kits.
 
 ### Tour pack
-Everything goes in a <a href="https://link.amazon/B03yh8KAb" rel="sponsored nofollow">Kemi Moto rear trunk organizer</a> (affiliate link). My helmet takes about half the space. The rest holds miscellaneous gear: camera gear when I'm recording, leftovers when I eat out. It stays mostly empty around town. I only fill it for road trips.
+Everything goes in a [Kemi Moto rear trunk organizer](https://link.amazon/B03yh8KAb) (Paid link, I earn a commission). My helmet takes about half the space. The rest holds miscellaneous gear: camera gear when I'm recording, leftovers when I eat out. It stays mostly empty around town. I only fill it for road trips.
 
 ### Left (low side) saddlebag
-Everything goes in <a href="https://link.amazon/B06A0gsoZ" rel="sponsored nofollow">Kemi Moto saddlebag liners</a> (affiliate link). This bag stays mostly empty so it can hold ride-specific or extra gear: chaps, rain suit and boots, or my coat or hoodie if the day warms up.
+Everything goes in [Kemi Moto saddlebag liners](https://link.amazon/B06A0gsoZ) (Paid link, I earn a commission). This bag stays mostly empty so it can hold ride-specific or extra gear: chaps, rain suit and boots, or my coat or hoodie if the day warms up.
 
 ### Right (high side) saddlebag
-Also in <a href="https://link.amazon/B06A0gsoZ" rel="sponsored nofollow">Kemi Moto saddlebag liners</a> (affiliate link). This is the roadside-fix bag.
+Also in [Kemi Moto saddlebag liners](https://link.amazon/B06A0gsoZ) (Paid link, I earn a commission). This is the roadside-fix bag.
 
 **Tire and recovery**
-
-- <a href="https://link.amazon/B00PK6LDw" rel="sponsored nofollow">Air compressor</a> (affiliate link)
-- <a href="https://link.amazon/B04JFcb9h" rel="sponsored nofollow">Tire repair kit</a> (affiliate link)
-- <a href="https://link.amazon/A03ckRPOH" rel="sponsored nofollow">Cargo net</a> (affiliate link)
-- <a href="https://link.amazon/B04SOe24z" rel="sponsored nofollow">Paracord</a> (affiliate link), 20-50 feet
-- <a href="https://link.amazon/B02iwY6ts" rel="sponsored nofollow">Emergency poncho</a> (affiliate link)
+- [Airmoto portable tire inflator](https://link.amazon/B0cOV2dBO) (Paid link, I earn a commission)
+- [BETOOLL tire repair kit](https://link.amazon/B06OpCH0L) (Paid link, I earn a commission)
+- [Cargo net](https://link.amazon/A03ckRPOH) (Paid link, I earn a commission)
+- [Paracord](https://link.amazon/B04SOe24z) (Paid link, I earn a commission), 20-50 feet
+- [Emergency poncho](https://link.amazon/B02iwY6ts) (Paid link, I earn a commission)
 
 **Tool roll**
-
-- <a href="https://link.amazon/B0c0JQ9xo" rel="sponsored nofollow">AstroAI pencil tire pressure gauge</a> (affiliate link)
-- <a href="https://link.amazon/B01d52fhT" rel="sponsored nofollow">Steelman portable folding hex key wrench</a> (affiliate link)
-- <a href="https://link.amazon/B01xmVA9t" rel="sponsored nofollow">Bondhus 10999 set of 9 ball-driver L-wrenches</a> (affiliate link)
-- <a href="https://link.amazon/B07pbBXxL" rel="sponsored nofollow">4" adjustable crescent wrench</a> (affiliate link)
+- [AstroAI pencil tire pressure gauge](https://link.amazon/B0c0JQ9xo) (Paid link, I earn a commission)
+- [Steelman portable folding hex key wrench](https://link.amazon/B01d52fhT) (Paid link, I earn a commission)
+- [Bondhus 10999 set of 9 ball-driver L-wrenches](https://link.amazon/B01xmVA9t) (Paid link, I earn a commission)
+- [4" adjustable crescent wrench](https://link.amazon/B07pbBXxL) (Paid link, I earn a commission)
 - 10mm socket
 - Bit set I put together from full kits: square, Phillips, flat, M4 hex, M5 hex, socket adapter
 - Driver and driver/bit extension
 - Zip ties, 20 feet of duct tape, mechanic's wire
-- <a href="https://link.amazon/B008zdTr3" rel="sponsored nofollow">Mechanix Wear ColdWork base layer winter gloves</a> (affiliate link)
-- <a href="https://link.amazon/B04x2T5rD" rel="sponsored nofollow">Neck gaiters</a> (affiliate link), the pack has six and two stay on the bike
+- [Mechanix Wear ColdWork base layer winter gloves](https://link.amazon/B008zdTr3) (Paid link, I earn a commission)
+- [Two neck gaiters](https://link.amazon/B04x2T5rD) (Paid link, I earn a commission)
 
 **First aid kit**
+- [Israeli bandage](https://link.amazon/B0eCWIU5b) (Paid link, I earn a commission)
+- [Disposable CPR face shields](https://link.amazon/B04vuufGR) (Paid link, I earn a commission), 2
+- [HyFin vent chest seals](https://link.amazon/B0fzJFE4z) (Paid link, I earn a commission), 2
+- [CAT tourniquet](https://link.amazon/B0b2sH1TX) (Paid link, I earn a commission)
+- [Trauma shears](https://link.amazon/B00g0ozhr) (Paid link, I earn a commission)
+- [Triangle bandage](https://link.amazon/B09EcGk5Z) (Paid link, I earn a commission)
+- [Thermal blanket](https://link.amazon/B0dVfq3Jp) (Paid link, I earn a commission)
+- [Field notebook](https://link.amazon/B00In2ddi) (Paid link, I earn a commission) and [TCCC card](https://link.amazon/B087IEadK) (Paid link, I earn a commission)
+- [Mini Sharpie](https://link.amazon/B0fPCIEGc) (Paid link, I earn a commission) and [pen light](https://link.amazon/B0gEprbvv) (Paid link, I earn a commission)
 
-- <a href="https://link.amazon/B0eCWIU5b" rel="sponsored nofollow">Israeli bandage</a> (affiliate link)
-- <a href="https://link.amazon/B04vuufGR" rel="sponsored nofollow">Disposable CPR face shields</a> (affiliate link), 2
-- <a href="https://link.amazon/B0fzJFE4z" rel="sponsored nofollow">HyFin vent chest seals</a> (affiliate link), 2
-- <a href="https://link.amazon/B0b2sH1TX" rel="sponsored nofollow">CAT tourniquet</a> (affiliate link)
-- <a href="https://link.amazon/B00g0ozhr" rel="sponsored nofollow">Trauma shears</a> (affiliate link)
-- <a href="https://link.amazon/B09EcGk5Z" rel="sponsored nofollow">Triangle bandage</a> (affiliate link)
-- <a href="https://link.amazon/B0dVfq3Jp" rel="sponsored nofollow">Thermal blanket</a> (affiliate link)
-- <a href="https://link.amazon/B00In2ddi" rel="sponsored nofollow">Field notebook</a> (affiliate link) and <a href="https://link.amazon/B087IEadK" rel="sponsored nofollow">TCCC card</a> (affiliate link)
-- <a href="https://link.amazon/B0fPCIEGc" rel="sponsored nofollow">Mini Sharpie</a> (affiliate link) and <a href="https://link.amazon/B0gEprbvv" rel="sponsored nofollow">pen light</a> (affiliate link)
-
-*Boo-boo kit:* <a href="https://link.amazon/B0aB1G4SK" rel="sponsored nofollow">pepto tablets</a> (affiliate link), <a href="https://link.amazon/B058GMmG1" rel="sponsored nofollow">assorted bandages</a> (affiliate link), <a href="https://link.amazon/B05Ji8IZK" rel="sponsored nofollow">alcohol prep wipes</a> (affiliate link), <a href="https://link.amazon/B04ET0zQh" rel="sponsored nofollow">iodine prep wipes</a> (affiliate link), <a href="https://link.amazon/B0322k4Q8" rel="sponsored nofollow">triple antibiotic ointment</a> (affiliate link), <a href="https://link.amazon/B0iTMy54D" rel="sponsored nofollow">gauze pads</a> (affiliate link), <a href="https://link.amazon/B00eAJWGG" rel="sponsored nofollow">tweezers</a> (affiliate link), <a href="https://link.amazon/B0h2rgeo9" rel="sponsored nofollow">sting pads</a> (affiliate link).
+*Boo-boo kit:* [pepto tablets](https://link.amazon/B0aB1G4SK) (Paid link, I earn a commission), [assorted bandages](https://link.amazon/B058GMmG1) (Paid link, I earn a commission), [alcohol prep wipes](https://link.amazon/B05Ji8IZK) (Paid link, I earn a commission), [iodine prep wipes](https://link.amazon/B04ET0zQh) (Paid link, I earn a commission), [triple antibiotic ointment](https://link.amazon/B0322k4Q8) (Paid link, I earn a commission), [gauze pads](https://link.amazon/B0iTMy54D) (Paid link, I earn a commission), [tweezers](https://link.amazon/B00eAJWGG) (Paid link, I earn a commission), [sting pads](https://link.amazon/B0h2rgeo9) (Paid link, I earn a commission).
 
 *Having a first aid kit is not the same as knowing how to use it. Take a first aid or Stop the Bleed class.*
 
@@ -87,7 +84,11 @@ Also in <a href="https://link.amazon/B06A0gsoZ" rel="sponsored nofollow">Kemi Mo
 ### Short aluminum replacement antenna
 - **What it does:** Looks much nicer than stock while still picking up a good signal.
 - **Why I chose it:** It looks much cleaner than the stock whip.
-- **Link:** <a href="https://link.amazon/B0bpxzdKx" rel="sponsored nofollow">Short Truck Antenna for 2015-2026 Chieftain/Roadmaster, on Amazon</a> (affiliate link)
+- **Link:** [Short Truck Antenna for 2015-2026 Chieftain/Roadmaster, on Amazon](https://link.amazon/B0bpxzdKx) (Paid link, I earn a commission)
 - **Video:** [3 Easy Mods for the Indian Roadmaster You Can Do in Your Driveway](https://www.youtube.com/watch?v=6k_YO4vh9Sk)
 
 ---
+
+## Get the rides and gear notes
+
+Get the rides and gear notes in your inbox. One email when there's something worth reading. [Sign up](/pages/newsletter.html)
