@@ -3,7 +3,7 @@ Date: 2026-11-30 09:00
 Author: The Unbound Nomad
 Category: Page
 Slug: polar-bear-run
-Status: published
+Status: draft
 Description: Polar Bear Run, Friday January 1, 2027, from Sheetz in Columbus, Ohio. Sign up to get the details by email.
 
 # Polar Bear Run
