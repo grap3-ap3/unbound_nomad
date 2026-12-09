@@ -10,7 +10,7 @@ Description: The participant agreement for the Polar Bear Run, Friday January 1,
 
 **Read this whole agreement before you sign. It affects your legal rights. By signing you give up the right to sue for injury or damage caused by ordinary negligence.**
 
-Signing is required to ride. Read every section, then check the box and type your name on the signing form: [Sign the waiver](https://form.jotform.com/263424047056050). (Draft link: the form is not yet approved for public use.)
+Signing is required to ride. Read every section, then check the box and type your name on the signing form. [Signing form link to be added when the waiver page is approved.]
 
 ## 1. The event
 
