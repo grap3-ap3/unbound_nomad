@@ -12,6 +12,8 @@ Description: The participant agreement for the Polar Bear Run, Friday January 1,
 
 Signing is required to ride. Read every section, then check the box and type your name on the signing form below.
 
+<iframe src="https://form.jotform.com/263424047056050" title="Polar Bear Run waiver signing form" width="100%" height="720" frameborder="0" style="border:0;max-width:100%;"></iframe>
+
 ## 1. The event
 
 The Polar Bear Run (the "Run") is a free, open group motorcycle ride on Friday, January 1, 2027. Riders meet at 11:30 a.m. at the Sheetz at 1555 Polaris Parkway, Columbus, Ohio 43240, and the group leaves at 12:00 p.m. to ride to a lunch stop chosen by the leader, with a short ride afterward if the weather allows. The route and the lunch stop may change or be cancelled at any time, including on the day. The leader may call off all or part of the Run because of weather, road conditions, mechanical problems or any other reason. Lunch and any other purchase are at each rider's own cost. There is no fee to take part.
