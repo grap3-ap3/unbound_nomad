@@ -12,6 +12,10 @@ Description: The participant agreement for the Polar Bear Run, Friday January 1,
 
 Read the full agreement below. Then check the box and type your full name on the signing form. Signing is required to ride.
 
+> ☐ **I have read the Polar Bear Run Participant Agreement, Release and Media Release, I understand it, and I agree to it. I understand it gives up legal rights, including the right to sue for ordinary negligence. I am 18 or older.**
+>
+> **Typed full name (this is my electronic signature):** *(required text field)*
+
 <iframe src="https://form.jotform.com/263424047056050" title="Polar Bear Run waiver signing form" width="100%" height="720" frameborder="0" style="border:0;max-width:100%;"></iframe>
 
 **THE UNBOUND NOMAD LLC AND PHIL GRIMES**
