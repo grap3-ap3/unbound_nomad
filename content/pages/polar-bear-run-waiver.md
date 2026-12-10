@@ -23,7 +23,7 @@ Read the full agreement below. Then check the box and type your full name on the
 
 **1. The event**
 
-The Polar Bear Run (the "Run") is a free, open group motorcycle ride on Friday, January 1, 2027. Riders meet at 11:30 a.m. at the Sheetz at 1555 Polaris Parkway, Columbus, Ohio 43240. The group leaves at 12:00 p.m. and rides to a lunch stop announced by The Unbound Nomad, with a short ride afterward if the weather allows. There is no fee. Lunch and any other purchase are at each rider's own cost. The route and lunch stop may change, and The Unbound Nomad may shorten, change or cancel any part of the Run at any time, including on the day, for weather, road conditions, mechanical problems or any other reason.
+The Polar Bear Run (the "Run") is a free, open group motorcycle ride on Friday, January 1, 2027. Riders gather at 11:00 a.m. at the Sheetz at 1555 Polaris Parkway, Columbus, Ohio 43240, and a safety briefing is given at 11:30 a.m. The group leaves at 12:00 p.m. and rides to a lunch stop announced by The Unbound Nomad, with a short ride afterward if the weather allows. There is no fee. Lunch and any other purchase are at each rider's own cost. The route and lunch stop may change, and The Unbound Nomad may shorten, change or cancel any part of the Run at any time, including on the day, for weather, road conditions, mechanical problems or any other reason.
 
 "The Unbound Nomad" means The Unbound Nomad LLC and Phil Grimes personally. "Released Parties" means The Unbound Nomad, any volunteer or helper at the Run, and each of their heirs, successors and assigns.
 

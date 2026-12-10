@@ -10,7 +10,7 @@ Description: Polar Bear Run, Friday January 1, 2027, from Sheetz in Columbus, Oh
 
 Friday, January 1, 2027. We meet at the Sheetz at 1555 Polaris Pkwy, Columbus, OH 43240.
 
-**Meet time:** 11:30am. **Leave time:** 12pm.
+**Gather:** 11:00am. **Safety briefing:** 11:30am. **Leave:** 12pm.
 
 **Ride:** from the Sheetz straight to lunch.
 
