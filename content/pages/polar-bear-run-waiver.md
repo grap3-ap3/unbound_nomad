@@ -3,7 +3,7 @@ Date: 2026-12-09 12:00
 Author: The Unbound Nomad
 Category: Page
 Slug: polar-bear-run-waiver
-Status: draft
+Status: published
 Description: The participant agreement for the Polar Bear Run, Friday January 1, 2027. Read it before you sign up.
 
 # Polar Bear Run: Participant Agreement, Release and Media Release

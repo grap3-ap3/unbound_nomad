@@ -18,6 +18,8 @@ Friday, January 1, 2027. We meet at the Sheetz at 1555 Polaris Pkwy, Columbus, O
 
 **Lunch stop:** announced by email before the ride.
 
+Before the ride, [sign the waiver](/pages/polar-bear-run-waiver.html).
+
 <div class="un-embed-loading" data-watch=".ml-embedded form, .ml-embedded iframe">Loading the sign-up form…</div>
 <div class="ml-embedded" data-form="C6VnnI"></div>
 
