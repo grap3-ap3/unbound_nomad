@@ -370,3 +370,66 @@ aside div > a {
 }
 .un-banner[hidden] { display: none; }
 .un-banner a { color: #ffffff; font-weight: 700; text-decoration: underline; }
+
+/* =========================================================
+   Sidebar fit (desktop/laptop): keep the whole menu, including
+   social icons, visible; scroll as a fallback on very short screens
+   ========================================================= */
+
+@media (min-width: 768px) {
+  aside {
+    overflow-y: auto !important;
+  }
+
+  aside > div {
+    padding: 22px 18px !important;
+  }
+
+  aside img {
+    width: 110px !important;
+    height: auto !important;
+  }
+
+  aside nav ul {
+    padding: 6px 0 !important;
+  }
+
+  aside nav ul li {
+    font-size: 1rem !important;
+    line-height: 1.4 !important;
+    padding: 2px 0 !important;
+  }
+
+  aside nav ul li a {
+    font-size: 1rem !important;
+    line-height: 1.4 !important;
+  }
+
+  aside ul.social {
+    padding-top: 12px !important;
+  }
+
+  aside ul.social a {
+    font-size: 1.1rem !important;
+    line-height: 30px !important;
+  }
+}
+
+@media (min-width: 768px) and (max-height: 800px) {
+  aside img {
+    width: 84px !important;
+  }
+
+  aside > div {
+    padding: 14px 14px !important;
+  }
+
+  aside nav ul li {
+    line-height: 1.25 !important;
+    padding: 1px 0 !important;
+  }
+
+  aside nav ul li a {
+    line-height: 1.25 !important;
+  }
+}
