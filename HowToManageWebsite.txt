@@ -23,6 +23,7 @@ WHERE THINGS LIVE
 	    published = live (pages also appear in the sidebar menu)
 	    hidden    = live at its URL but not listed (pages only; a hidden blog post is still public)
 	    draft     = not built at all, so it can't be seen on the site
+	  Order:        menu position for published pages (01, 02, ...). REQUIRED on every Status: published page
 	  Description:  search-result text (about 150 characters)
 	  Meta_title:   overrides the browser-tab title
 	  Og_image:     share image, e.g. images/something.jpg

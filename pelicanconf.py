@@ -66,7 +66,9 @@ ARTICLE_ORDER_BY = 'reversed-date'
 PAGE_PATHS = ['pages']
 PAGE_URL = 'pages/{slug}.html'
 PAGE_SAVE_AS = 'pages/{slug}.html'
-PAGES_ORDER_BY = 'date'
+# Sidebar menu order: each published page has an `Order:` line (01, 02, ...).
+# Every published page needs one, or the sort in partial/sidebar.html breaks.
+PAGES_SORT_ATTRIBUTE = 'order'
 # Drafts (Status: draft) are not written to the site at all, so they can't be viewed by URL
 DRAFT_SAVE_AS = ''
 DRAFT_PAGE_SAVE_AS = ''

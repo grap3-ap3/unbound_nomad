@@ -1,4 +1,5 @@
 Title: About The Unbound Nomad
+Order: 13
 Date: 2025-12-06
 Author: The Unbound Nomad
 Category: Page

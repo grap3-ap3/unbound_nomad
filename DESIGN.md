@@ -24,7 +24,7 @@ This file lives in the repo root on the `content` branch. It is not published (P
 
 ## Colors
 
-Defined in `content/extra/custom.css`. Use these; don't introduce new brand colors.
+Defined in `content/extra/custom.css`. Use these; don't introduce new brand colors. Phil confirmed these live colors on 12/13/2026, over the older #30A000 / #6000A0 values that still appear in some briefs.
 
 | Role | Value | Where |
 |---|---|---|
@@ -51,6 +51,7 @@ Rules:
 
 - Flex theme: dark purple sidebar on the left (logo, page menu, social icons), content on the right. On phones the sidebar stacks on top.
 - Sidebar menu = pages with `Status: published`. Keep it short; pages that shouldn't be in it use `Status: hidden`.
+- Every `Status: published` page needs an `Order:` line (two digits: `01`, `02`, ...). It sets the menu position (`PAGES_SORT_ATTRIBUTE = 'order'` in pelicanconf.py), and a published page without one can break the menu. Current order: rides and booking, gift, newsletter, Polar Bear Run, MotoPin, free guides, gear, about.
 - Content column only. No full-bleed sections outside the theme's main column.
 - Phones first: check every new page at about 390 px wide. Nothing scrolls sideways.
 

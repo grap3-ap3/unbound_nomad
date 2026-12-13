@@ -1,4 +1,5 @@
 Title: Gear I Carry
+Order: 12
 Date: 2026-11-16 09:00
 Author: The Unbound Nomad
 Category: Page

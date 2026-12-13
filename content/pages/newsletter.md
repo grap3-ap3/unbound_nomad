@@ -1,4 +1,5 @@
 Title: Newsletter
+Order: 06
 Date: 2026-07-07
 Author: The Unbound Nomad
 Category: Page
@@ -18,4 +19,4 @@ New here? Grab the free Triple Nickel card, a one-page printable: [https://unbou
 
 ---
 
-Looking for something to read now? See the [Rider Resources and Downloads](/pages/resources.html) page or the [blog](/blog/index.html).
+Looking for something to read now? See the [Rider Resources and Downloads](/pages/resources.html) page or the [blog](/category/blog.html).
