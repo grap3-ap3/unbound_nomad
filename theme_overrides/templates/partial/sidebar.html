@@ -1,12 +1,19 @@
 <aside>
   <div>
-    <a href="{{ SITEURL }}/">
+    <a class="un-home" href="{{ SITEURL }}/">
       {% if SITELOGO %}
       <img src="{{ SITELOGO }}" alt="{{ SITETITLE or SITENAME }} logo" title="{{ SITETITLE or SITENAME }}" width="140" height="140">
       {% else %}
       <img src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/img/profile.png" alt="{{ SITETITLE or SITENAME }} logo" title="{{ SITETITLE or SITENAME }}">
       {% endif %}
+      <span class="un-brandname" aria-hidden="true">{{ SITENAME }}</span>
     </a>
+
+    {# Phones: the menu and social icons fold behind a "Menu" button. It starts open so it works
+       without JavaScript; the script below closes it on phones and keeps it open on desktop
+       (where the button is hidden by custom.css). #}
+    <details class="un-menu" id="un-menu" open>
+    <summary><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</summary>
 
     {% if SITETITLE %}
     <h1>
@@ -76,15 +83,25 @@
       {% for name, link in SOCIAL %}
       <li>
         <a class="sc-{{ name }}"
-           {% if name in relme %}rel="me"{% endif %}
            href="{{ link }}"
-           target="_blank">
-          <i class="{% if name in solid %}fa-solid{% else %}fa-brands{% endif %} fa-{{ name }}"></i>
+           aria-label="{{ name|capitalize }}"
+           target="_blank" rel="{% if name in relme %}me {% endif %}noopener">
+          <i class="{% if name in solid %}fa-solid{% else %}fa-brands{% endif %} fa-{{ name }}" aria-hidden="true"></i>
         </a>
       </li>
       {% endfor %}
     </ul>
     {% endif %}
+    </details>
+    <script>
+      (function () {
+        var d = document.getElementById("un-menu");
+        var mq = window.matchMedia("(min-width: 768px)");
+        var sync = function () { d.open = mq.matches; };
+        sync();
+        if (mq.addEventListener) { mq.addEventListener("change", sync); } else { mq.addListener(sync); }
+      })();
+    </script>
   </div>
 
   {% if GOOGLE_ADSENSE and GOOGLE_ADSENSE.ads.aside %}
