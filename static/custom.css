@@ -433,3 +433,72 @@ aside div > a {
     line-height: 1.25 !important;
   }
 }
+
+/* =========================================================
+   Phone menu (12/13/2026): a slim bar with the logo, the site
+   name and a "Menu" button instead of the full stacked sidebar.
+   Markup: <details class="un-menu"> in partial/sidebar.html
+   ========================================================= */
+
+.un-brandname { display: none; }
+
+@media (min-width: 768px) {
+  .un-menu > summary { display: none; }
+}
+
+@media (max-width: 767px) {
+  aside > div {
+    position: relative;
+    padding: 8px 16px !important;
+    text-align: left;
+  }
+  aside > div > a.un-home {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    margin: 0 !important;
+    padding-right: 110px;           /* room for the Menu button */
+    color: #ffffff;
+    text-decoration: none;
+  }
+  aside > div > a.un-home img {
+    width: 44px;
+    height: 44px;
+    max-width: none;
+  }
+  .un-brandname {
+    display: inline;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .un-menu > summary {
+    position: absolute;
+    top: 10px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 44px;               /* comfortable tap target */
+    padding: 0 14px;
+    border: 2px solid var(--unbound-secondary);
+    border-radius: 6px;
+    color: var(--unbound-secondary);
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+  }
+  .un-menu > summary::-webkit-details-marker { display: none; }
+  .un-menu > summary::marker { content: ""; }
+  .un-menu[open] > summary {
+    background: var(--unbound-secondary);
+    color: #1a0028;
+  }
+  .un-menu nav,
+  .un-menu ul.social { text-align: center; }
+  .un-menu nav { padding-top: 8px; }
+  .un-menu ul.social { padding-bottom: 12px; }
+}

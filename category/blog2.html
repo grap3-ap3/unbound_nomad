@@ -89,9 +89,13 @@
 
 <aside>
   <div>
-    <a href="https://unboundnomad.com/">
+    <a class="un-home" href="https://unboundnomad.com/">
       <img src="/images/logo-web.jpg" alt="The Unbound Nomad logo" title="The Unbound Nomad" width="140" height="140">
+      <span class="un-brandname" aria-hidden="true">The Unbound Nomad</span>
     </a>
+
+    <details class="un-menu" id="un-menu" open>
+    <summary><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</summary>
 
 
 
@@ -186,32 +190,46 @@
       <li>
         <a class="sc-facebook"
            href="https://www.facebook.com/theunboundnomad"
-           target="_blank">
-          <i class="fa-brands fa-facebook"></i>
+           aria-label="Facebook"
+           target="_blank" rel="noopener">
+          <i class="fa-brands fa-facebook" aria-hidden="true"></i>
         </a>
       </li>
       <li>
         <a class="sc-instagram"
            href="https://www.instagram.com/unbound_nomad/"
-           target="_blank">
-          <i class="fa-brands fa-instagram"></i>
+           aria-label="Instagram"
+           target="_blank" rel="noopener">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
         </a>
       </li>
       <li>
         <a class="sc-tiktok"
            href="https://www.tiktok.com/@unbound_nomad"
-           target="_blank">
-          <i class="fa-brands fa-tiktok"></i>
+           aria-label="Tiktok"
+           target="_blank" rel="noopener">
+          <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
         </a>
       </li>
       <li>
         <a class="sc-youtube"
            href="https://www.youtube.com/channel/UCSwqxCzCY1_h9rxFOdAtbBg"
-           target="_blank">
-          <i class="fa-brands fa-youtube"></i>
+           aria-label="Youtube"
+           target="_blank" rel="noopener">
+          <i class="fa-brands fa-youtube" aria-hidden="true"></i>
         </a>
       </li>
     </ul>
+    </details>
+    <script>
+      (function () {
+        var d = document.getElementById("un-menu");
+        var mq = window.matchMedia("(min-width: 768px)");
+        var sync = function () { d.open = mq.matches; };
+        sync();
+        if (mq.addEventListener) { mq.addEventListener("change", sync); } else { mq.addListener(sync); }
+      })();
+    </script>
   </div>
 
 </aside>
