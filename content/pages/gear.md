@@ -76,11 +76,13 @@ Also in [Kemi Moto saddlebag liners](https://link.amazon/B06A0gsoZ) (Paid link, 
 - **What it does:** Makes my arms and shoulders a little more comfortable on long rides, and it looks really cool.
 - **Why I chose it:** It looks really cool, and the extra height makes me a lot more comfortable on 300-500 mile days.
 - **Link:** [KST Kustoms Apache Bagger handlebars](https://www.kstkustoms.com/products/apache-baggers-for-18-23-chieftain-indian-handlebars)
+- **Video:** [Indian Roadmaster: Apache Bars and LED Headlight](https://www.youtube.com/watch?v=q3L_LZ6m2kE)
 
 ### Eagle Lights 7" LED headlight with halo ring
 - **What it does:** Sheds light on the dark night.
 - **Why I chose it:** I like the halo look, and the extra brightness really helps on dark nights.
 - **Link:** [Eagle Lights 7" Generation III LED headlight, black halo ring](https://eaglelights.com/collections/motorcycle-headlights-driving-lights/products/eagle-lights-7-round-led-headlight-generation-iii-black-halo-ring)
+- **Video:** [Indian Roadmaster: Apache Bars and LED Headlight](https://www.youtube.com/watch?v=q3L_LZ6m2kE)
 
 ### Short aluminum replacement antenna
 - **What it does:** Looks much nicer than stock while still picking up a good signal.
