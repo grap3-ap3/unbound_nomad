@@ -21,8 +21,7 @@ This policy covers the website at unboundnomad.com, run by The Unbound Nomad (Ph
 
 - **Booking and trip-planning requests.** The [booking form](/pages/booking.html) asks for things like your name, contact details, and what kind of ride you want. I use this to reply to you and plan your ride. The form is run by Jotform, which stores your submission for me.
 - **Newsletter sign-up.** If you sign up, your email address (and name, if you give it) goes to MailerLite, which I use to send the newsletter. Every email has an unsubscribe link.
-- **Purchases.** Digital downloads are sold through Gumroad, and some payments go through Square. They handle your payment details; I never see your full card number. I receive what I need to fulfill the order, such as your name and email. Gift certificates are emailed to the buyer, so I use the buyer's email for that. If an item has to be shipped, such as a patch that comes with a gift certificate, Square's checkout asks for a shipping address, and I use it only to mail that item.
-- **Email.** If you email me, I'll have your address and whatever you write, and I use it only to reply.
+- **Purchases.** Digital downloads are sold through Gumroad, and some payments go through Square. They handle your payment details; I never see your full card number. I receive what I need to fulfill the order, such as your name and email. Gift certificates are emailed to the buyer, so I use the buyer's email for that.- **Email.** If you email me, I'll have your address and whatever you write, and I use it only to reply.
 
 ## Information collected automatically
 

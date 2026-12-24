@@ -39,7 +39,6 @@ The Unbound Nomad LLC is based in Ohio, USA. You can reach me at **unboundnomad@
 - **No expiration, no fees, no cash value.** A gift certificate doesn't expire, carries no fees, and can't be redeemed for cash. Refunds are covered in the section on refunds and returns below.
 - **Transferable.** The recipient can give it to anyone else.
 - **Dates and weather.** Micro-Adventure dates are set together and depend on the weather. I'll reschedule rather than ride in unsafe conditions.
-- **Free patch offers.** When a certificate comes with a free patch, the offer terms are on the gift certificate page. The patch is mailed to the address you give at checkout, while supplies last.
 
 ## 5. Digital products
 

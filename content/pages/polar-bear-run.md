@@ -17,7 +17,7 @@ Friday, January 1, 2027. We meet at the Sheetz at 1555 Polaris Pkwy, Columbus, O
 
 **Lunch:** at your own cost. Lunch is the plan, and a short ride follows if the weather allows.
 
-**Lunch stop:** announced by email before the ride.
+**Lunch stop:** Lunch confirmed; details emailed to registered riders.
 
 Before the ride, [sign the waiver](/pages/polar-bear-run-waiver.html).
 

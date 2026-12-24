@@ -5,9 +5,11 @@ Author: The Unbound Nomad
 Category: Page
 Slug: gift-certificates
 Status: published
-Description: Gift certificates for motorcycle trip plans and guided Micro-Adventures from The Unbound Nomad. Emailed the same day, no expiration and no fees, and a free Broken Wings patch with $150 or more.
+Description: Gift certificates for motorcycle trip plans and guided Micro-Adventures from The Unbound Nomad. Emailed the same day, no expiration and no fees.
 
 Riders are hard to shop for. A trip plan or a day on the road is easy to give and is never the wrong size. Every certificate is emailed to you the same day.
+
+Open for the 2027 riding season. Order any time.
 
 *All sales are final: no returns or refunds, with a few exceptions listed in the [Terms of Service](/pages/terms.html).*
 
@@ -51,19 +53,11 @@ Guided Micro-Adventures, ridden in the 2027 season. See [Micro-Adventures](micro
 
 ---
 
-## Bonus: a Free Broken Wings Patch
-
-Any certificate of **$150 or more** comes with a free Broken Wings patch, mailed with a note. The offer runs from Friday 11/27 through Tuesday 12/22, or while the patches last.
-
----
-
 ## How It Works
 
 1. Buy the certificate here (Square checkout).
 2. I email you a printable certificate the same day, with the recipient's name and a code like UN-GIFT-001.
 3. They book through the [booking form](booking.html) and put the code in "Anything else I should know?"
-
-**Order by Tuesday 12/22** to have it by Christmas Eve.
 
 ---
 
