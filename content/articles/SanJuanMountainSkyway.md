@@ -83,7 +83,7 @@ The San Juan Skyway was designated by the U.S. Secretary of Transportation as an
 ## Interested in This Ride?
 
 <p style="margin:1rem 0 1.25rem 0;">
-  <a href="/pages//pages/booking.md"
+  <a href="/pages/booking.html"
      style="display:inline-block; background-color:#660099; color:#3DA80A;
             padding:0.7rem 1.6rem; border-radius:6px; text-decoration:none;
             font-weight:600;">
