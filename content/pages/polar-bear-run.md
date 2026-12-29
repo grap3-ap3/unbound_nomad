@@ -15,7 +15,9 @@ Friday, January 1, 2027. We meet at the Sheetz at 1555 Polaris Pkwy, Columbus, O
 
 **Ride:** from the Sheetz straight to lunch.
 
-**Lunch:** at your own cost. Lunch is the plan, and a short ride follows if the weather allows.
+**Lunch:** at your own cost. A short ride follows if the weather allows.
+
+**Weather:** In the unlikely event of ice, snow or a winter advisory, we would cancel this ride.
 
 **Lunch stop:** Lunch confirmed; details emailed to registered riders.
 
