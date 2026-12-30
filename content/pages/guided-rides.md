@@ -86,9 +86,9 @@ Designed for clubs, veteran groups, or a tight crew of friends.
 
 ---
 
-## 2026 Ride Options
+## Ride Options
 
-These are some of the core runs available for 2026. Availability may shift with travel and weather, but this is the flavor you can expect.
+Here are some of the core runs. Availability may shift with travel and weather, but this is the flavor you can expect.
 
 ### Rim of the World
 
@@ -106,23 +106,7 @@ A legendary Midwest loop full of curves, cliffs, rock formations, and scenic pul
 
 A curated taste of Ohio's Windy 9 - carefully stitched together into one solid day of riding.
 
-More rides will be added throughout the 2026 season as scouting and travel continue.
-
----
-
-## 2026 Ride Calendar (Tentative)
-
-| Month | Region | Focus |
-|------:|--------|-------|
-| April | Hocking Hills, OH | Spring Shakedown - first twisties of the year |
-| May | SE Ohio | Local shakedown rides |
-| June | Smoky Mountains (TN/NC) | Dragon & Skyway area |
-| July | Blue Ridge Parkway (VA/NC) | Ridge Run - scenic sweepers & overlooks |
-| August | Appalachia (WV/KY) | Coal Country Curves |
-| September | Hocking Hills / SE Ohio | Fall Preview - early color & cool temps |
-| October | Blue Ridge & Skyline Drive | Peak Color Run - fall foliage focus |
-
-> All dates are tentative. Additional pop-up rides may be announced throughout the season.
+More rides may be added as scouting and travel continue.
 
 For the latest ride announcements, follow **[@unbound_nomad](https://www.instagram.com/unbound_nomad/)**.
 

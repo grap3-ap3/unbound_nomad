@@ -132,7 +132,7 @@ Rides built to be remembered.
 
 ## The Road Ahead
 
-I’m back on my feet, rebuilding, and riding into 2026 with more purpose than ever.
+I’m back on my feet, rebuilding, and riding with more purpose than ever.
 
 These days I’m riding a 2026 Indian Roadmaster Dark Horse. Her name is Tȟašína Máni - Tasha for short.
 
@@ -142,7 +142,7 @@ If you want to actually *feel* like a nomad for a day or a week…
 
 Then saddle up.
 
-Let’s make 2026 the year you stop dreaming about the perfect ride - and go take it.
+Stop dreaming about the perfect ride. Go take it.
 
 <p style="margin:1.5rem 0;">
   <a href="booking.html" class="un-btn">
