@@ -42,7 +42,7 @@ You show up with a full tank. I handle the rest.
 
 ---
 
-## 2026 Ride Types
+## Ride Types
 
 ### Standard Single-Day Ride - **$119 per rider**
 
@@ -122,7 +122,7 @@ If you have a specific region in mind, mention it when you reach out - if it’s
 
 ## Book a Ride or Reserve a Date
 
-If you see a month or region that gets your attention - or you want to reserve a **Private Group Ride** before dates fill up:
+Ask for a ride in the month or region you want - or reserve a **Private Group Ride** before dates fill up:
 
 <p style="margin:1rem 0 1.25rem 0;">
   <a href="booking.html" class="un-btn">
