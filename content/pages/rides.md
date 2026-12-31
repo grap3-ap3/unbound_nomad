@@ -1,4 +1,5 @@
 Title: Rides
+Description: In previous years, The Unbound Nomad focused on a fixed annual ride calendar. The focus now is flexible, high-quality single-day rides.
 Date: 2025-12-06 12:10
 Author: The Unbound Nomad
 Category: Page
