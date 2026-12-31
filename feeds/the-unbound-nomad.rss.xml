@@ -88,14 +88,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Broken Wings
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -156,14 +156,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       26 Days, 6,000 Miles
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -200,14 +200,14 @@
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Are You Actually Ready to Ride?&lt;/h1&gt;
+    "&gt;Are You Actually Ready to Ride?&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -263,14 +263,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Broken Wings Project
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -333,14 +333,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Rider Readiness System™
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -376,14 +376,14 @@ Some rides are serious.&lt;/p&gt;
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Group Riding Done Right&lt;/h1&gt;
+    "&gt;Group Riding Done Right&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -438,14 +438,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Ohio's Windy 9
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -506,14 +506,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       History at 70 MPH
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -576,14 +576,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Durango Rendezvous
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -646,14 +646,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The High Desert
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -716,14 +716,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Route 66
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -783,14 +783,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -854,14 +854,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -925,14 +925,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Blue Ridge Parkway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -992,14 +992,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Daytona Bike Week
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1059,14 +1059,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Ohio Bike Week
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1127,14 +1127,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Sturgis Motorcycle Rally
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1195,14 +1195,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Yellowstone National Park Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1262,14 +1262,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Beartooth Highway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1329,14 +1329,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Cherohala Skyway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1396,14 +1396,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Skyline Drive Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1463,14 +1463,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Tail of the Dragon Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1530,14 +1530,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Native American Scenic Byway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1597,14 +1597,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Badlands Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1667,14 +1667,14 @@ The Badlands deliver a dramatic mix of &lt;strong&gt;chiseled spires&lt;/strong&
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Devil's Tower Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1734,14 +1734,14 @@ The Badlands deliver a dramatic mix of &lt;strong&gt;chiseled spires&lt;/strong&
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Natchez Trace Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1802,14 +1802,14 @@ The Badlands deliver a dramatic mix of &lt;strong&gt;chiseled spires&lt;/strong&
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Northwest Passage Scenic Byway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1869,14 +1869,14 @@ The Badlands deliver a dramatic mix of &lt;strong&gt;chiseled spires&lt;/strong&
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       San Juan Mountain Skyway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;

@@ -190,14 +190,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Broken Wings
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -258,14 +258,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Broken Wings
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -354,14 +354,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       26 Days, 6,000 Miles
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -422,14 +422,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       26 Days, 6,000 Miles
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -494,7 +494,8 @@
 &lt;p&gt;Arriving home - engine off, sitting still for the first time in nearly a month - was an ending. But it was the kind of ending that's really a pause. A moment to take stock of what the road gave you before you go back out and ask it for more.&lt;/p&gt;
 &lt;p&gt;I'll be asking.&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 6 of 6. Start from the beginning with &lt;a href="https://unboundnomad.com/blog/route-66-end-to-end-part-1.html#route-66-end-to-end-part-1"&gt;Part 1.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Route 66"/><category term="Reflection"/></entry><entry><title>Are You Actually Ready to Ride? What Prepared Riders Do That Most Don't</title><link href="https://unboundnomad.com/blog/are-you-ready-to-ride-rider-readiness-system.html" rel="alternate"/><published>2026-07-21T06:00:00+00:00</published><updated>2026-07-21T06:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-07-21:/blog/are-you-ready-to-ride-rider-readiness-system.html</id><summary type="html">&lt;!-- ========================= --&gt;
+&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 6 of 6. Start from the beginning with &lt;a href="https://unboundnomad.com/blog/route-66-end-to-end-part-1.html#route-66-end-to-end-part-1"&gt;Part 1.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Planning a ride of your own? See &lt;a href="https://unboundnomad.com/pages/guided-rides.html"&gt;Guided Rides&lt;/a&gt; or &lt;a href="https://unboundnomad.com/pages/concierge-trip-planning.html"&gt;Concierge Trip Planning&lt;/a&gt;.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Route 66"/><category term="Reflection"/></entry><entry><title>Are You Actually Ready to Ride? What Prepared Riders Do That Most Don't</title><link href="https://unboundnomad.com/blog/are-you-ready-to-ride-rider-readiness-system.html" rel="alternate"/><published>2026-07-21T06:00:00+00:00</published><updated>2026-07-21T06:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-07-21:/blog/are-you-ready-to-ride-rider-readiness-system.html</id><summary type="html">&lt;!-- ========================= --&gt;
 &lt;!--      CINEMATIC HERO       --&gt;
 &lt;!-- PLACEHOLDER: Replace background gradient with a real photo.         --&gt;
 &lt;!-- Ideal shot: rider gearing up, pre-ride inspection, or packed bike.  --&gt;
@@ -515,14 +516,14 @@
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Are You Actually Ready to Ride?&lt;/h1&gt;
+    "&gt;Are You Actually Ready to Ride?&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -554,14 +555,14 @@
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Are You Actually Ready to Ride?&lt;/h1&gt;
+    "&gt;Are You Actually Ready to Ride?&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -671,14 +672,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Broken Wings Project
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -739,14 +740,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Broken Wings Project
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -796,7 +797,8 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
 &lt;p&gt;The product is real. The community it serves is real. The next phase is building the distribution to match.&lt;/p&gt;
 &lt;p&gt;If you ride, you already know someone this is for.&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 5 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-history-at-70mph-part-4.html#route-66-history-at-70mph-part-4"&gt;Read Part 4 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Business"/><category term="Broken Wings"/><category term="Entrepreneurship"/></entry><entry><title>Rider Readiness System (2026 Touring Edition)</title><link href="https://unboundnomad.com/blog/rider-readiness-system.html" rel="alternate"/><published>2026-07-18T12:00:00+00:00</published><updated>2026-07-18T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-07-18:/blog/rider-readiness-system.html</id><summary type="html">&lt;!-- Summary: A premium touring checklist system built to help riders pack smarter, ride safer, and roll out with confidence. --&gt;
+&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 5 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-history-at-70mph-part-4.html#route-66-history-at-70mph-part-4"&gt;Read Part 4 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Planning a ride of your own? See &lt;a href="https://unboundnomad.com/pages/guided-rides.html"&gt;Guided Rides&lt;/a&gt; or &lt;a href="https://unboundnomad.com/pages/concierge-trip-planning.html"&gt;Concierge Trip Planning&lt;/a&gt;.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Business"/><category term="Broken Wings"/><category term="Entrepreneurship"/></entry><entry><title>Rider Readiness System (2026 Touring Edition)</title><link href="https://unboundnomad.com/blog/rider-readiness-system.html" rel="alternate"/><published>2026-07-18T12:00:00+00:00</published><updated>2026-07-18T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-07-18:/blog/rider-readiness-system.html</id><summary type="html">&lt;!-- Summary: A premium touring checklist system built to help riders pack smarter, ride safer, and roll out with confidence. --&gt;
 
 &lt;!-- ========================= --&gt;
 &lt;!--      CINEMATIC HERO       --&gt;
@@ -843,14 +845,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Rider Readiness System™
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -915,14 +917,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Rider Readiness System™
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1031,14 +1033,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Group Riding Done Right&lt;/h1&gt;
+    "&gt;Group Riding Done Right&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -1066,14 +1068,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Group Riding Done Right&lt;/h1&gt;
+    "&gt;Group Riding Done Right&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -1178,14 +1180,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Ohio's Windy 9
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1246,14 +1248,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Ohio's Windy 9
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1327,7 +1329,7 @@ I put together a free guide - &lt;em&gt;Ohio's Windy 9: A Rider's Guide&lt;/em&g
 &lt;h2&gt;Want Someone to Handle the Planning For You?&lt;/h2&gt;
 &lt;p&gt;If you'd rather show up and ride than spend hours researching roads, that's exactly what The Unbound Nomad is built for.&lt;/p&gt;
 &lt;p&gt;I offer two ways to take the stress out of planning:&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Micro-Adventures&lt;/strong&gt; - guided single-day rides on roads like these, starting at $150. You show up with a full tank and the right gear. I handle the rest.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://unboundnomad.com/pages/rides.html"&gt;Day Rides&lt;/a&gt;&lt;/strong&gt; - single-day rides on roads like these, starting at $119 per rider. You show up with a full tank and the right gear. I handle the rest.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Concierge Trip Planning&lt;/strong&gt; - custom multi-day itineraries built around your goals, your pace, your skill level, and the kind of riding you love. Routes, stops, lodging guidance, GPX files - all designed by someone who's ridden the miles himself. Starting at $75.&lt;/p&gt;
 &lt;p&gt;No algorithms. No generic Google routes. Just real planning from a real rider.&lt;/p&gt;
 &lt;p&gt;👉 &lt;strong&gt;&lt;a href="https://unboundnomad.com/pages/booking.html"&gt;Plan your ride at unboundnomad.com&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
@@ -1379,14 +1381,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       History at 70 MPH
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1447,14 +1449,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       History at 70 MPH
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1551,7 +1553,8 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
 &lt;p&gt;&lt;img alt="Kansas plains" src="https://unboundnomad.com/images/rt66/p4/kansas3.jpg"&gt;&lt;/p&gt;
 &lt;p&gt;The road gives back what you're willing to notice.&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 4 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-durango-rendezvous-part-3.html#route-66-durango-rendezvous-part-3"&gt;Read Part 3 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Kansas"/><category term="Colorado"/><category term="History"/><category term="Route 66"/></entry><entry><title>Durango Rendezvous: Finding My Place in the Motorcycle Community</title><link href="https://unboundnomad.com/blog/route-66-durango-rendezvous-part-3.html" rel="alternate"/><published>2026-07-07T12:00:00+00:00</published><updated>2026-07-07T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-07-07:/blog/route-66-durango-rendezvous-part-3.html</id><summary type="html">&lt;!-- Summary: Eight nights at a casino on the Southern Ute Reservation, a bucket list road, a rider development course, and an honest look at what it feels like to be an outsider at a motorcycle rally. --&gt;
+&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 4 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-durango-rendezvous-part-3.html#route-66-durango-rendezvous-part-3"&gt;Read Part 3 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Planning a ride of your own? See &lt;a href="https://unboundnomad.com/pages/guided-rides.html"&gt;Guided Rides&lt;/a&gt; or &lt;a href="https://unboundnomad.com/pages/concierge-trip-planning.html"&gt;Concierge Trip Planning&lt;/a&gt;.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Kansas"/><category term="Colorado"/><category term="History"/><category term="Route 66"/></entry><entry><title>Durango Rendezvous: Finding My Place in the Motorcycle Community</title><link href="https://unboundnomad.com/blog/route-66-durango-rendezvous-part-3.html" rel="alternate"/><published>2026-07-07T12:00:00+00:00</published><updated>2026-07-07T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-07-07:/blog/route-66-durango-rendezvous-part-3.html</id><summary type="html">&lt;!-- Summary: Eight nights at a casino on the Southern Ute Reservation, a bucket list road, a rider development course, and an honest look at what it feels like to be an outsider at a motorcycle rally. --&gt;
 
 &lt;!-- ========================= --&gt;
 &lt;!--      CINEMATIC HERO       --&gt;
@@ -1598,14 +1601,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Durango Rendezvous
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1668,14 +1671,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Durango Rendezvous
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1762,7 +1765,8 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
 
 &lt;p&gt;Some weeks give you what you planned for. Some give you something better. This one gave me both, depending on the moment.&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 3 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-high-desert-part-2.html#route-66-high-desert-part-2"&gt;Read Part 2 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Durango"/><category term="Rally"/><category term="Community"/></entry><entry><title>The High Desert: Page, Monument Valley, and Four Corners</title><link href="https://unboundnomad.com/blog/route-66-high-desert-part-2.html" rel="alternate"/><published>2026-06-30T12:00:00+00:00</published><updated>2026-06-30T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-06-30:/blog/route-66-high-desert-part-2.html</id><summary type="html">&lt;!-- Summary: Navajo Bridge, Horseshoe Bend, Monument Valley, and Four Corners - the ride home through the American Southwest delivered some of the most breathtaking miles of the entire trip. --&gt;
+&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 3 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-high-desert-part-2.html#route-66-high-desert-part-2"&gt;Read Part 2 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Planning a ride of your own? See &lt;a href="https://unboundnomad.com/pages/guided-rides.html"&gt;Guided Rides&lt;/a&gt; or &lt;a href="https://unboundnomad.com/pages/concierge-trip-planning.html"&gt;Concierge Trip Planning&lt;/a&gt;.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Road Trip"/><category term="Durango"/><category term="Rally"/><category term="Community"/></entry><entry><title>The High Desert: Page, Monument Valley, and Four Corners</title><link href="https://unboundnomad.com/blog/route-66-high-desert-part-2.html" rel="alternate"/><published>2026-06-30T12:00:00+00:00</published><updated>2026-06-30T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-06-30:/blog/route-66-high-desert-part-2.html</id><summary type="html">&lt;!-- Summary: Navajo Bridge, Horseshoe Bend, Monument Valley, and Four Corners - the ride home through the American Southwest delivered some of the most breathtaking miles of the entire trip. --&gt;
 
 &lt;!-- ========================= --&gt;
 &lt;!--      CINEMATIC HERO       --&gt;
@@ -1809,14 +1813,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The High Desert
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1879,14 +1883,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The High Desert
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -1951,7 +1955,8 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
 &lt;p&gt;I came into this part of the ride with no particular agenda beyond the waypoints. I left with something I didn't know I was looking for.&lt;/p&gt;
 &lt;p&gt;The road has a way of doing that.&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 2 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-end-to-end-part-1.html#route-66-end-to-end-part-1"&gt;Read Part 1 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Tours"/><category term="Road Trip"/><category term="Southwest"/><category term="Monument Valley"/></entry><entry><title>Route 66: End to End on Two Wheels, Part 1</title><link href="https://unboundnomad.com/blog/route-66-end-to-end-part-1.html" rel="alternate"/><published>2026-06-21T12:00:00+00:00</published><updated>2026-06-21T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-06-21:/blog/route-66-end-to-end-part-1.html</id><summary type="html">&lt;!-- Summary: 2,400 miles of American history, roadside kitsch, and long meditative roads. Here's what I found riding Route 66 end to end on two wheels. --&gt;
+&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 2 of a 6-part series. &lt;a href="https://unboundnomad.com/blog/route-66-end-to-end-part-1.html#route-66-end-to-end-part-1"&gt;Read Part 1 here.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Planning a ride of your own? See &lt;a href="https://unboundnomad.com/pages/guided-rides.html"&gt;Guided Rides&lt;/a&gt; or &lt;a href="https://unboundnomad.com/pages/concierge-trip-planning.html"&gt;Concierge Trip Planning&lt;/a&gt;.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Adventure"/><category term="Tours"/><category term="Road Trip"/><category term="Southwest"/><category term="Monument Valley"/></entry><entry><title>Route 66: End to End on Two Wheels, Part 1</title><link href="https://unboundnomad.com/blog/route-66-end-to-end-part-1.html" rel="alternate"/><published>2026-06-21T12:00:00+00:00</published><updated>2026-06-21T12:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-06-21:/blog/route-66-end-to-end-part-1.html</id><summary type="html">&lt;!-- Summary: 2,400 miles of American history, roadside kitsch, and long meditative roads. Here's what I found riding Route 66 end to end on two wheels. --&gt;
 
 &lt;!-- ========================= --&gt;
 &lt;!--      CINEMATIC HERO       --&gt;
@@ -1998,14 +2003,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Route 66
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2067,14 +2072,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Route 66
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2173,7 +2178,8 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
 &lt;p&gt;&lt;img alt="Route 66 to the end" src="https://unboundnomad.com/images/rt66/p1/totheend.jpg"&gt;&lt;/p&gt;
 &lt;p&gt;Take your time. The road will wait.&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 1 of a 6-part series.&lt;/em&gt;&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Route 66"/><category term="Adventure"/><category term="Tours"/><category term="Road Trip"/></entry><entry><title>I'm Riding Route 66 in Four Days. Here's Why.</title><link href="https://unboundnomad.com/blog/legends-never-die-im-riding-it.html" rel="alternate"/><published>2026-05-20T00:00:00+00:00</published><updated>2026-05-20T00:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-05-20:/blog/legends-never-die-im-riding-it.html</id><summary type="html">&lt;!-- ========================= --&gt;
+&lt;p&gt;&lt;em&gt;This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 1 of a 6-part series.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Planning a ride of your own? See &lt;a href="https://unboundnomad.com/pages/guided-rides.html"&gt;Guided Rides&lt;/a&gt; or &lt;a href="https://unboundnomad.com/pages/concierge-trip-planning.html"&gt;Concierge Trip Planning&lt;/a&gt;.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Route 66"/><category term="Adventure"/><category term="Tours"/><category term="Road Trip"/></entry><entry><title>I'm Riding Route 66 in Four Days. Here's Why.</title><link href="https://unboundnomad.com/blog/legends-never-die-im-riding-it.html" rel="alternate"/><published>2026-05-20T00:00:00+00:00</published><updated>2026-05-20T00:00:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2026-05-20:/blog/legends-never-die-im-riding-it.html</id><summary type="html">&lt;!-- ========================= --&gt;
 &lt;!--      CINEMATIC HERO       --&gt;
 &lt;!-- ========================= --&gt;
 
@@ -2218,14 +2224,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2287,14 +2293,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Rides"/><category term="Mot
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2392,14 +2398,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Blog"/><category term="Moto
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2465,14 +2471,14 @@ Some are about destinations.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2541,7 +2547,8 @@ Motorcycles come and go.&lt;/p&gt;
 &lt;p&gt;But some things don’t disappear -&lt;br&gt;
 they just keep moving forward.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Legends never die.&lt;/strong&gt;&lt;br&gt;
-They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Route 66"/><category term="Indian Motorcycle"/><category term="Tours"/><category term="Adventure"/></entry><entry><title>Blue Ridge Parkway Tour</title><link href="https://unboundnomad.com/blog/blue-ridge-parkway-tour.html" rel="alternate"/><published>2024-01-14T14:15:00+00:00</published><updated>2024-01-14T14:15:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2024-01-14:/blog/blue-ridge-parkway-tour.html</id><summary type="html">&lt;!-- ========================= --&gt;
+They ride on.&lt;/p&gt;
+&lt;p&gt;Planning a ride of your own? See &lt;a href="https://unboundnomad.com/pages/guided-rides.html"&gt;Guided Rides&lt;/a&gt; or &lt;a href="https://unboundnomad.com/pages/concierge-trip-planning.html"&gt;Concierge Trip Planning&lt;/a&gt;.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Route 66"/><category term="Indian Motorcycle"/><category term="Tours"/><category term="Adventure"/></entry><entry><title>Blue Ridge Parkway Tour</title><link href="https://unboundnomad.com/blog/blue-ridge-parkway-tour.html" rel="alternate"/><published>2024-01-14T14:15:00+00:00</published><updated>2024-01-14T14:15:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2024-01-14:/blog/blue-ridge-parkway-tour.html</id><summary type="html">&lt;!-- ========================= --&gt;
 &lt;!--      CINEMATIC HERO       --&gt;
 &lt;!-- ========================= --&gt;
 
@@ -2586,14 +2593,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Blue Ridge Parkway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2653,14 +2660,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Blue Ridge Parkway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2736,14 +2743,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Daytona Bike Week
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2803,14 +2810,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Daytona Bike Week
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2886,14 +2893,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Ohio Bike Week
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -2954,14 +2961,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Ohio Bike Week
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3037,14 +3044,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Sturgis Motorcycle Rally
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3105,14 +3112,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Sturgis Motorcycle Rally
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3188,14 +3195,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Yellowstone National Park Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3255,14 +3262,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Yellowstone National Park Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3337,14 +3344,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Beartooth Highway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3404,14 +3411,14 @@ They ride on.&lt;/p&gt;</content><category term="Rides"/><category term="Motorcy
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Beartooth Highway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3489,14 +3496,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Cherohala Skyway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3556,14 +3563,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Cherohala Skyway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3639,14 +3646,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Skyline Drive Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3706,14 +3713,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Skyline Drive Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3789,14 +3796,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Tail of the Dragon Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3856,14 +3863,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Tail of the Dragon Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -3938,14 +3945,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Native American Scenic Byway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4005,14 +4012,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Native American Scenic Byway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4087,14 +4094,14 @@ With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Badlands Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4157,14 +4164,14 @@ The Badlands deliver a dramatic mix of &lt;strong&gt;chiseled spires&lt;/strong&
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Badlands Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4254,14 +4261,14 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Devil's Tower Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4321,14 +4328,14 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Devil's Tower Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4400,14 +4407,14 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Natchez Trace Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4468,14 +4475,14 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Natchez Trace Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4508,7 +4515,7 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
   approximate dates, starting point, and how many riders you expect.
 &lt;/p&gt;</content><category term="Rides"/><category term="Motorcycles"/><category term="Lifestyle"/><category term="Adventure"/><category term="Tours"/></entry><entry><title>Ohio's Windy 9 Tour</title><link href="https://unboundnomad.com/blog/ohios-windy-9-tour.html" rel="alternate"/><published>2024-01-13T20:43:00+00:00</published><updated>2024-01-13T20:43:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2024-01-13:/blog/ohios-windy-9-tour.html</id><summary type="html">&lt;p&gt;9 Thrilling Routes, 1 Great Destination. Ohio’s Windy 9 is a motorcycling destination comprised of 9 routes. Eight begin and end in Athens, Ohio, and the ninth, the Triple Nickel, runs one way from Athens. The abundance of curves and elevation change along these roads make this a popular …&lt;/p&gt;</summary><content type="html">&lt;p&gt;9 Thrilling Routes, 1 Great Destination. Ohio’s Windy 9 is a motorcycling destination comprised of 9 routes. Eight begin and end in Athens, Ohio, and the ninth, the Triple Nickel, runs one way from Athens. The abundance of curves and elevation change along these roads make this a popular destination for motorcyclists. This route can be customized to fit the time you have available so come for 1, ride all 9, or let The Unbound Nomad create a customized package just for you!
 &lt;br&gt;&lt;/p&gt;
-&lt;h1&gt;The Windy 9&lt;/h1&gt;
+&lt;h2 class="un-h1-look"&gt;The Windy 9&lt;/h2&gt;
 &lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -4576,6 +4583,10 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;hr&gt;
+&lt;p style="margin:1.5rem 0;"&gt;
+  &lt;a href="https://unboundnomad.com/pages/windy9-guide.html" class="un-btn"&gt;Get the free Windy 9 guide&lt;/a&gt;
+&lt;/p&gt;
+
 &lt;h2&gt;Interested in This Ride?&lt;/h2&gt;
 &lt;p style="margin:1rem 0 1.25rem 0;"&gt;
   &lt;a href="https://unboundnomad.com/pages/booking.html"
@@ -4634,14 +4645,14 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Northwest Passage Scenic Byway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4701,14 +4712,14 @@ The route winds through &lt;strong&gt;Badlands National Park&lt;/strong&gt;, str
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Northwest Passage Scenic Byway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4793,14 +4804,14 @@ Along the Idaho/Montana border is the DeVoto Cedar Grove, where the ashes of con
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       San Juan Mountain Skyway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4860,14 +4871,14 @@ Along the Idaho/Montana border is the DeVoto Cedar Grove, where the ashes of con
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       San Juan Mountain Skyway Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -4941,7 +4952,7 @@ Along the Idaho/Montana border is the DeVoto Cedar Grove, where the ashes of con
 &lt;p&gt;It's also important to remember that other vehicles may not be able to stop as quickly as you can in wet conditions. This means you should be extra cautious when changing lanes or passing other vehicles.&lt;/p&gt;
 &lt;p&gt;By maintaining a safe following distance, you'll give yourself more time to react to sudden changes in traffic and reduce the risk of a collision.&lt;/p&gt;
 &lt;p&gt;Call to action: Always leave enough space between yourself and other vehicles when riding in the rain. Remember to calculate your following distance by picking a fixed object on the road and counting "one thousand one, one thousand two, one thousand three, one thousand four."&lt;/p&gt;
-&lt;h1&gt;Tip 6: Use proper lighting&lt;/h1&gt;
+&lt;h2&gt;Tip 6: Use proper lighting&lt;/h2&gt;
 &lt;p&gt;Riding a motorcycle in the rain can greatly reduce your visibility on the road. This is why it's important to use proper lighting to make yourself more visible to other drivers. Your headlights, taillights, and turn signals are especially important in wet weather conditions.&lt;/p&gt;
 &lt;p&gt;Make sure that all of your lights are working properly before you hit the road. You should also clean your lights regularly to remove any dirt or debris that could impair their effectiveness. Consider installing high-visibility bulbs or reflective tape to make your motorcycle more visible.&lt;/p&gt;
 &lt;p&gt;When riding in the rain, always use your headlights, even during the day. This can help you see better, but it also makes you more visible to other drivers. Use your turn signals to indicate your intentions, and be sure to use your brake light to alert other drivers when you are slowing down or coming to a stop.&lt;/p&gt;
@@ -4985,7 +4996,7 @@ Along the Idaho/Montana border is the DeVoto Cedar Grove, where the ashes of con
 &lt;li&gt;When pulling over, make sure to find a safe place off the road. Look for a rest area, gas station, or other sheltered location. Once you've pulled over, wait until the rain subsides before continuing your ride.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;Call to action: Know when it's time to pull over and wait out the rain. Always prioritize your safety over getting to your destination quickly.&lt;/p&gt;
-&lt;h1&gt;Conclusion&lt;/h1&gt;
+&lt;h2&gt;Conclusion&lt;/h2&gt;
 &lt;p&gt;Riding a motorcycle in the rain can be a challenging experience, but with the right preparation and safety measures, it can also be an enjoyable one. By following the 10 essential tips we've outlined in this article, you can stay safe and prepared while riding in wet weather.&lt;/p&gt;
 &lt;p&gt;From checking your motorcycle before hitting the road to knowing when to pull over, we've covered everything you need to know to stay safe and enjoy the ride in the rain. Remember to always do a pre-ride inspection, invest in quality rain gear, maintain a safe speed, avoid standing water, maintain a safe distance, use proper lighting, watch out for oil and debris, be extra cautious at intersections, stay focused and alert, and know when to pull over.&lt;/p&gt;
 &lt;p&gt;By incorporating these tips into your rainy day riding routine, you'll be better equipped to handle the challenges that come with wet weather. So don't let a little rain stop you from enjoying your ride, just make sure you're prepared and safe while doing so. Happy riding!&lt;/p&gt;

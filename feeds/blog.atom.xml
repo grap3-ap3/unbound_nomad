@@ -190,14 +190,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Broken Wings
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -258,14 +258,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Broken Wings
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -327,14 +327,14 @@
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Group Riding Done Right&lt;/h1&gt;
+    "&gt;Group Riding Done Right&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -362,14 +362,14 @@
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Group Riding Done Right&lt;/h1&gt;
+    "&gt;Group Riding Done Right&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -474,14 +474,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -543,14 +543,14 @@
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       The Legends Never Die Tour
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -603,7 +603,7 @@
 &lt;p&gt;&lt;strong&gt;- Phil&lt;/strong&gt;
 The Unbound Nomad&lt;/p&gt;</content><category term="Blog"/><category term="Motorcycles"/><category term="Route 66"/><category term="Indian Motorcycle"/><category term="Adventure"/><category term="Legends Never Die Tour"/></entry><entry><title>Ohio's Windy 9 Tour</title><link href="https://unboundnomad.com/blog/ohios-windy-9-tour.html" rel="alternate"/><published>2024-01-13T20:43:00+00:00</published><updated>2024-01-13T20:43:00+00:00</updated><author><name>The Unbound Nomad</name></author><id>tag:unboundnomad.com,2024-01-13:/blog/ohios-windy-9-tour.html</id><summary type="html">&lt;p&gt;9 Thrilling Routes, 1 Great Destination. Ohio’s Windy 9 is a motorcycling destination comprised of 9 routes. Eight begin and end in Athens, Ohio, and the ninth, the Triple Nickel, runs one way from Athens. The abundance of curves and elevation change along these roads make this a popular …&lt;/p&gt;</summary><content type="html">&lt;p&gt;9 Thrilling Routes, 1 Great Destination. Ohio’s Windy 9 is a motorcycling destination comprised of 9 routes. Eight begin and end in Athens, Ohio, and the ninth, the Triple Nickel, runs one way from Athens. The abundance of curves and elevation change along these roads make this a popular destination for motorcyclists. This route can be customized to fit the time you have available so come for 1, ride all 9, or let The Unbound Nomad create a customized package just for you!
 &lt;br&gt;&lt;/p&gt;
-&lt;h1&gt;The Windy 9&lt;/h1&gt;
+&lt;h2 class="un-h1-look"&gt;The Windy 9&lt;/h2&gt;
 &lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -671,6 +671,10 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Blog"/><category term="Moto
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;hr&gt;
+&lt;p style="margin:1.5rem 0;"&gt;
+  &lt;a href="https://unboundnomad.com/pages/windy9-guide.html" class="un-btn"&gt;Get the free Windy 9 guide&lt;/a&gt;
+&lt;/p&gt;
+
 &lt;h2&gt;Interested in This Ride?&lt;/h2&gt;
 &lt;p style="margin:1rem 0 1.25rem 0;"&gt;
   &lt;a href="https://unboundnomad.com/pages/booking.html"
@@ -727,7 +731,7 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Blog"/><category term="Moto
 &lt;p&gt;It's also important to remember that other vehicles may not be able to stop as quickly as you can in wet conditions. This means you should be extra cautious when changing lanes or passing other vehicles.&lt;/p&gt;
 &lt;p&gt;By maintaining a safe following distance, you'll give yourself more time to react to sudden changes in traffic and reduce the risk of a collision.&lt;/p&gt;
 &lt;p&gt;Call to action: Always leave enough space between yourself and other vehicles when riding in the rain. Remember to calculate your following distance by picking a fixed object on the road and counting "one thousand one, one thousand two, one thousand three, one thousand four."&lt;/p&gt;
-&lt;h1&gt;Tip 6: Use proper lighting&lt;/h1&gt;
+&lt;h2&gt;Tip 6: Use proper lighting&lt;/h2&gt;
 &lt;p&gt;Riding a motorcycle in the rain can greatly reduce your visibility on the road. This is why it's important to use proper lighting to make yourself more visible to other drivers. Your headlights, taillights, and turn signals are especially important in wet weather conditions.&lt;/p&gt;
 &lt;p&gt;Make sure that all of your lights are working properly before you hit the road. You should also clean your lights regularly to remove any dirt or debris that could impair their effectiveness. Consider installing high-visibility bulbs or reflective tape to make your motorcycle more visible.&lt;/p&gt;
 &lt;p&gt;When riding in the rain, always use your headlights, even during the day. This can help you see better, but it also makes you more visible to other drivers. Use your turn signals to indicate your intentions, and be sure to use your brake light to alert other drivers when you are slowing down or coming to a stop.&lt;/p&gt;
@@ -771,7 +775,7 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Blog"/><category term="Moto
 &lt;li&gt;When pulling over, make sure to find a safe place off the road. Look for a rest area, gas station, or other sheltered location. Once you've pulled over, wait until the rain subsides before continuing your ride.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;Call to action: Know when it's time to pull over and wait out the rain. Always prioritize your safety over getting to your destination quickly.&lt;/p&gt;
-&lt;h1&gt;Conclusion&lt;/h1&gt;
+&lt;h2&gt;Conclusion&lt;/h2&gt;
 &lt;p&gt;Riding a motorcycle in the rain can be a challenging experience, but with the right preparation and safety measures, it can also be an enjoyable one. By following the 10 essential tips we've outlined in this article, you can stay safe and prepared while riding in wet weather.&lt;/p&gt;
 &lt;p&gt;From checking your motorcycle before hitting the road to knowing when to pull over, we've covered everything you need to know to stay safe and enjoy the ride in the rain. Remember to always do a pre-ride inspection, invest in quality rain gear, maintain a safe speed, avoid standing water, maintain a safe distance, use proper lighting, watch out for oil and debris, be extra cautious at intersections, stay focused and alert, and know when to pull over.&lt;/p&gt;
 &lt;p&gt;By incorporating these tips into your rainy day riding routine, you'll be better equipped to handle the challenges that come with wet weather. So don't let a little rain stop you from enjoying your ride, just make sure you're prepared and safe while doing so. Happy riding!&lt;/p&gt;

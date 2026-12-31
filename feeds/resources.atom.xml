@@ -20,14 +20,14 @@
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Are You Actually Ready to Ride?&lt;/h1&gt;
+    "&gt;Are You Actually Ready to Ride?&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -59,14 +59,14 @@
   text-align:center;
 "&gt;
   &lt;div style="padding:0 2rem;"&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    "&gt;Are You Actually Ready to Ride?&lt;/h1&gt;
+    "&gt;Are You Actually Ready to Ride?&lt;/h2&gt;
     &lt;p style="
       margin:0;
       font-size:1.15rem;
@@ -178,14 +178,14 @@ The Unbound Nomad&lt;/p&gt;</content><category term="Resources"/><category term=
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Rider Readiness System™
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
@@ -250,14 +250,14 @@ Some rides are serious.&lt;/p&gt;
     color:white;
     padding:0 1rem;
   "&gt;
-    &lt;h1 style="
+    &lt;h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     "&gt;
       Rider Readiness System™
-    &lt;/h1&gt;
+    &lt;/h2&gt;
 
     &lt;p style="
       margin:0.8rem 0 0 0;
