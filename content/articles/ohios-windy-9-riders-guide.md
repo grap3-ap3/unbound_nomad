@@ -182,7 +182,7 @@ If you'd rather show up and ride than spend hours researching roads, that's exac
 
 I offer two ways to take the stress out of planning:
 
-**Micro-Adventures** - guided single-day rides on roads like these, starting at $150. You show up with a full tank and the right gear. I handle the rest.
+**[Day Rides]({filename}/pages/rides.md)** - single-day rides on roads like these, starting at $119 per rider. You show up with a full tank and the right gear. I handle the rest.
 
 **Concierge Trip Planning** - custom multi-day itineraries built around your goals, your pace, your skill level, and the kind of riding you love. Routes, stops, lodging guidance, GPX files - all designed by someone who's ridden the miles himself. Starting at $75.
 
