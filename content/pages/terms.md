@@ -4,7 +4,7 @@ Author: The Unbound Nomad
 Category: Page
 Slug: terms
 Status: hidden
-Description: Terms of service for The Unbound Nomad LLC: the website, guided rides and concierge trip planning, gift certificates, and digital downloads.
+Description: Terms of service for The Unbound Nomad LLC: the website, rides and concierge trip planning, gift certificates, and digital downloads.
 
 Last updated: 11/26/2026
 

@@ -39,8 +39,8 @@ FAVICON = 'favicon.png'
 
 # --- SEO / sharing ---
 # Pages and articles can override these with `Meta_title:`, `Description:` and `Og_image:` metadata.
-SITE_META_TITLE = 'The Unbound Nomad | Guided Motorcycle Rides & Trip Planning'
-SITEDESCRIPTION = ("Guided motorcycle rides, concierge trip planning, and rider resources from "
+SITE_META_TITLE = 'The Unbound Nomad | Motorcycle Rides & Trip Planning'
+SITEDESCRIPTION = ("Motorcycle rides, concierge trip planning, and rider resources from "
                    "The Unbound Nomad. You show up. We handle the rest.")
 OG_DEFAULT_IMAGE = 'images/og-default.jpg'
 REL_CANONICAL = True

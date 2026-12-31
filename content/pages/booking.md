@@ -2,7 +2,7 @@ Title: Book a Ride
 Order: 04
 Slug: booking
 Status: published
-Description: Book a guided motorcycle ride or concierge trip plan with The Unbound Nomad. Tell me what kind of ride you're after and I'll usually reply within 24 hours.
+Description: Book a motorcycle ride or concierge trip plan with The Unbound Nomad. Tell me what kind of ride you're after and I'll usually reply within 24 hours.
 
 Tell me what kind of ride you’re looking for. Bring the route or destination you want and I’ll plan the details, or tell me what you’re after and we’ll shape it together. I usually respond within 24 hours.
 

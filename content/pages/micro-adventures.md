@@ -6,7 +6,7 @@ Category: Page
 Tags: Motorcycle rides, Guided rides, Micro-adventures
 Slug: micro-adventures
 Status: published
-Description: Guided half-day and full-day motorcycle Micro-Adventures from The Unbound Nomad: scenic, curated roads and zero planning stress.
+Description: Half-day and full-day motorcycle Micro-Adventures from The Unbound Nomad: scenic, curated roads and zero planning stress.
 
 *Ride. Reset. Return different.*
 
