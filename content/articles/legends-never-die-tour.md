@@ -75,6 +75,8 @@ Description: A once-in-a-generation ride across Route 66 honoring the machines, 
 
 </div>
 
+**This ride is complete. It ran May 25 to June 3, 2026.**
+
 Some rides are about distance.  
 Some are about destinations.
 
@@ -137,22 +139,9 @@ You *do* need to show up with the right mindset.
 
 ---
 
-## Getting Involved
+## The Ride Is Complete
 
-Details are still being finalized, but the dates are set.
-
-If you’re interested in:
-- Riding along for part or all of the journey  
-- Meeting up along the route  
-- Supporting or sponsoring the ride  
-- Following the story as it unfolds  
-
-This is the time to raise your hand.
-
-👉 **Reach out and start the conversation.**
-
-Because legends aren’t built by spectators -  
-they’re built by the ones who ride.
+The Legends Never Die Tour ran May 25 to June 3, 2026. [Read the ride story, starting with Part 1](/blog/route-66-end-to-end-part-1.html).
 
 ---
 
