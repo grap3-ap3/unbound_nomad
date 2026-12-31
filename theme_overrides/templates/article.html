@@ -44,15 +44,15 @@
   {% endif %}
 
   <div>
-    {{ article.content|replace('<img ', '<img loading="lazy" decoding="async" ')|replace('<img loading="lazy" decoding="async" ', '<img ', 1) }}
+    {{ article.content|replace('<img ', '<img loading="lazy" decoding="async" ')|replace('<img loading="lazy" decoding="async" ', '<img ', 1)|replace('href="https://link.amazon/', 'rel="sponsored nofollow" href="https://link.amazon/') }}
   </div>
-  {% if article.category|string == 'Rides' %}
-  <section class="un-ride-signup" style="margin:2rem 0;padding:1.25rem;border:2px solid #660099;border-radius:8px;">
-    <h3 style="margin-top:0;color:#660099;">Get the next ride guide by email</h3>
-    <p>About once a month: route guides, gear notes and trip dates, before they reach the blog. Unsubscribe any time.</p>
-    <div class="un-embed-loading" data-watch=".ml-embedded form, .ml-embedded iframe">Loading the sign-up form…</div>
-    <div class="ml-embedded" data-form="Mpv8Be"></div>
-  </section>
+  {# Email signup: Rides, Blog and Resources posts. Never a second form if the post body already has one. #}
+  {% if article.category|string in ['Rides', 'Blog', 'Resources'] and article.slug != 'impressum' and 'ml-embedded' not in article.content %}
+    {% if article.category|string == 'Rides' %}
+      {% set signup_heading = 'Get the next ride guide by email' %}
+      {% set signup_intro = 'About once a month: route guides, gear notes and trip dates, before they reach the blog. Unsubscribe any time.' %}
+    {% endif %}
+    {% include "partial/signup.html" %}
   {% endif %}
   <div class="tag-cloud">
     <p>

@@ -213,3 +213,5 @@ Take your time. The road will wait.
 ---
 
 *This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 1 of a 6-part series.*
+
+Planning a ride of your own? See [Guided Rides]({filename}/pages/guided-rides.md) or [Concierge Trip Planning]({filename}/pages/concierge-trip-planning.md).

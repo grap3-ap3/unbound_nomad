@@ -187,3 +187,5 @@ Some weeks give you what you planned for. Some give you something better. This o
 ---
 
 *This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 3 of a 6-part series. [Read Part 2 here.](https://unboundnomad.com/blog/route-66-high-desert-part-2.html#route-66-high-desert-part-2)*
+
+Planning a ride of your own? See [Guided Rides]({filename}/pages/guided-rides.md) or [Concierge Trip Planning]({filename}/pages/concierge-trip-planning.md).

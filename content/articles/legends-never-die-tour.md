@@ -158,3 +158,5 @@ they just keep moving forward.
 
 **Legends never die.**  
 They ride on.
+
+Planning a ride of your own? See [Guided Rides]({filename}/pages/guided-rides.md) or [Concierge Trip Planning]({filename}/pages/concierge-trip-planning.md).

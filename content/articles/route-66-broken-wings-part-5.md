@@ -145,3 +145,5 @@ If you ride, you already know someone this is for.
 ---
 
 *This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 5 of a 6-part series. [Read Part 4 here.](https://unboundnomad.com/blog/route-66-history-at-70mph-part-4.html#route-66-history-at-70mph-part-4)*
+
+Planning a ride of your own? See [Guided Rides]({filename}/pages/guided-rides.md) or [Concierge Trip Planning]({filename}/pages/concierge-trip-planning.md).

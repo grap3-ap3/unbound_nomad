@@ -64,6 +64,7 @@ Summary: A free rider's guide to all nine of Ohio's Windy 9 motorcycle routes - 
     Get the Free Guide
   </a>
   <p style="margin-top:1rem;font-size:0.88rem;color:#888;">Free download. No spam. Just good roads.</p>
+<!-- signup -->
 </section>
 
 ---

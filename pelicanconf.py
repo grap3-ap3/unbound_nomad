@@ -96,6 +96,12 @@ DEFAULT_PAGINATION = 5
 # Uncomment following line if you want document-relative URLs when developing
 RELATIVE_URLS = True
 
+# --- Email signup box wording ---
+# Fill these in to change the heading/intro on every signup box the templates add
+# (posts, home, gear, about, micro-adventures, Windy 9 guide). Empty = the standard wording.
+SIGNUP_HEADING = ''
+SIGNUP_INTRO = ''
+
 DISPLAY_CATEGORIES_ON_MENU = False
 DISPLAY_PAGES_ON_MENU = True
 MAIN_MENU = False

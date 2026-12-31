@@ -24,6 +24,10 @@ Tripple Nickel|91.5 miles|:|2.25 hours|
 
 ---
 
+<p style="margin:1.5rem 0;">
+  <a href="{filename}/pages/windy9-guide.md" class="un-btn">Get the free Windy 9 guide</a>
+</p>
+
 ## Interested in This Ride?
 
 <p style="margin:1rem 0 1.25rem 0;">
