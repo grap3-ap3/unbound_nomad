@@ -99,8 +99,8 @@ RELATIVE_URLS = True
 # --- Email signup box wording ---
 # Fill these in to change the heading/intro on every signup box the templates add
 # (posts, home, gear, about, micro-adventures, Windy 9 guide). Empty = the standard wording.
-SIGNUP_HEADING = ''
-SIGNUP_INTRO = ''
+SIGNUP_HEADING = 'Get the free Windy 9 Ride-Day Planner'
+SIGNUP_INTRO = 'Sign up, confirm by email, and your welcome email brings the planner. Then about once a month: route guides, gear notes and trip dates. Unsubscribe any time.'
 
 DISPLAY_CATEGORIES_ON_MENU = False
 DISPLAY_PAGES_ON_MENU = True
