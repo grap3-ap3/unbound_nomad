@@ -13,6 +13,9 @@
   </p>
   <p class="un-hero-note">New: <a href="{{ SITEURL }}/pages/motopin.html">MotoPin</a>, one-tap GPS pins for your rides. Now on Google Play.</p>
 </section>
+{% else %}
+{# Pages 2+ of a listing: one visible h1 #}
+<article><header><h1>{% if tag is defined and tag %}Tagged {{ tag.name }}{% elif category is defined and category %}{{ category.name }}{% elif author is defined and author %}Posts by {{ author.name }}{% else %}Rides &amp; Stories{% endif %} &ndash; Page {{ articles_page.number }}</h1></header></article>
 {% endif %}
 
 {% if GOOGLE_ADSENSE and GOOGLE_ADSENSE.ads.index_top %}

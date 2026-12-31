@@ -47,14 +47,14 @@ Description: Rider resources and digital tools from The Unbound Nomad: route gui
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.6rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       Rider Resources
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;
@@ -83,7 +83,7 @@ If it shows up here, it has been tested on the road.
 
 ---
 
-# Rider Readiness System&trade; (2026 Touring Edition)
+## Rider Readiness System&trade; (2026 Touring Edition) {: .un-h1-look }
 
 ![Rider Readiness Cover]({static}/images/rider-readiness/cover.png)
 
@@ -109,7 +109,7 @@ Use it before every ride. Refine your setup. Roll out confident.
 
 ---
 
-# MotoPin: One-Tap GPS Pins
+## MotoPin: One-Tap GPS Pins {: .un-h1-look }
 
 See something worth remembering mid-ride? One tap drops a GPS pin, and MotoPin sorts out what it was after the ride: nearby places, categories, trips, and GPX or KML export. Free for up to 5 pins; Pro is a one-time purchase. Android only for now.
 
@@ -125,7 +125,7 @@ See something worth remembering mid-ride? One tap drops a GPS pin, and MotoPin s
 
 ---
 
-# Ohio's Windy 9: Free Rider's Guide
+## Ohio's Windy 9: Free Rider's Guide {: .un-h1-look }
 
 Nine routes. About 800 miles. Southeast Ohio's finest roads - profiled from personal saddle time on every mile.
 
@@ -145,7 +145,7 @@ Not a tourism brochure. Honest riding intel: full route profiles, difficulty rat
 
 ---
 
-# Stay in the Loop
+## Stay in the Loop {: .un-h1-look }
 
 New resources, route guides, and tools get announced to the newsletter first - before anything shows up on the blog or social.
 
@@ -155,7 +155,7 @@ No spam. No daily noise. Just the good stuff, when there's something worth sendi
 
 ---
 
-# More Rider Tools Coming
+## More Rider Tools Coming {: .un-h1-look }
 
 Additional digital tools and ride resources are in development, including:
 

@@ -1,11 +1,12 @@
 Title: Durango Rendezvous: Finding My Place in the Motorcycle Community
+Meta_title: Durango Rendezvous Motorcycle Rally | The Unbound Nomad
 Date: 2026-07-07 12:00
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Adventure, Road Trip, Durango, Rally, Community
 Slug: route-66-durango-rendezvous-part-3
 Status: published
-Description: Eight nights at a casino on the Southern Ute Reservation, a bucket list road, a rider development course, and an honest look at what it feels like to be an outsider at a motorcycle rally.
+Description: Part 3 of my Route 66 ride: eight nights at a casino on the Southern Ute Reservation, a bucket list road, and an honest look at a motorcycle rally.
 <!-- Summary: Eight nights at a casino on the Southern Ute Reservation, a bucket list road, a rider development course, and an honest look at what it feels like to be an outsider at a motorcycle rally. -->
 
 <!-- ========================= -->
@@ -53,14 +54,14 @@ Description: Eight nights at a casino on the Southern Ute Reservation, a bucket 
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       Durango Rendezvous
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

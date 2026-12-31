@@ -489,3 +489,9 @@ aside div > a {
   .un-menu nav { padding-top: 8px; }
   .un-menu ul.social { padding-bottom: 12px; }
 }
+
+/* Body headings that were h1: same size, one h1 per page */
+main article h2.un-h1-look {
+  font-size: 2.4em;
+  margin: 0.67em 0;
+}

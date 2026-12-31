@@ -5,7 +5,7 @@ Author: The Unbound Nomad
 Category: Page
 Slug: gear
 Status: published
-Description: The gear that stays on my bike and the mods I've made to it, from a biker who plans routes and guides rides.
+Description: The gear that stays on my bike and the mods I've made to it, from a biker who plans routes and guides rides, with notes on each piece.
 
 *As an Amazon Associate I earn from qualifying purchases.*
 

@@ -6,7 +6,7 @@ Tags: Motorcycle rides, Guided rides, Micro-adventures
 Slug: rides
 Status: hidden
 
-# Micro-Adventures & Guided Rides
+## Micro-Adventures & Guided Rides {: .un-h1-look }
 
 In previous years, The Unbound Nomad focused on a fixed annual ride calendar.  
 The focus now is **flexible, high-quality single-day guided rides** built around you.

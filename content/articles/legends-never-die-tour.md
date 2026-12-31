@@ -53,14 +53,14 @@ Description: A once-in-a-generation ride across Route 66 honoring the machines, 
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       Legends Never Die Tour
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

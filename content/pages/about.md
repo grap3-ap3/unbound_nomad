@@ -76,12 +76,12 @@ And what I came back to was simple:
     <tr>
       <td style="padding:0 10px;">
         <img src="{static}/images/Accident1.png"
-             alt="Accident Damage Image 1"
+             alt="Purple motorcycle front fairing with a dark gouge where the paint and plastic were torn away"
              style="width:300px; height:200px; object-fit:cover; border-radius:6px; display:block; margin:0 auto; float:none !important;">
       </td>
       <td style="padding:0 10px;">
         <img src="{static}/images/Accident2.png"
-             alt="Accident Damage Image 2"
+             alt="Purple motorcycle side cover with a dark gouge and scratches near the kickstand"
              style="width:300px; height:200px; object-fit:cover; border-radius:6px; display:block; margin:0 auto; float:none !important;">
       </td>
     </tr>

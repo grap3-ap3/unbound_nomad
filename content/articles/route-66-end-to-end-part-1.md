@@ -1,4 +1,5 @@
 Title: Route 66: End to End on Two Wheels, Part 1
+Meta_title: Route 66 End to End on Two Wheels | The Unbound Nomad
 Date: 2026-06-21 12:00
 Author: The Unbound Nomad
 Category: Rides
@@ -53,14 +54,14 @@ Description: 2,400 miles of American history, roadside kitsch, and long meditati
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       Route 66
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

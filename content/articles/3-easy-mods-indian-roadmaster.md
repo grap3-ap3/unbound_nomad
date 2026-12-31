@@ -1,11 +1,12 @@
 Title: 3 Easy Mods for the Indian Roadmaster You Can Do in Your Driveway
+Meta_title: 3 Easy Indian Roadmaster Mods | The Unbound Nomad
 Date: 2026-11-19 11:00
 Author: The Unbound Nomad
 Category: Blog
 Tags: Indian Motorcycle, Gear, YouTube
 Slug: 3-easy-mods-indian-roadmaster
 Status: published
-Description: First mods on my 2026 Indian Roadmaster Dark Horse: a short antenna, a purple Klockwerks windshield, and HogWorkz highway pegs, all done in one morning with basic tools.
+Description: First mods on my 2026 Indian Roadmaster Dark Horse: a short antenna, a purple Klockwerks windshield, and HogWorkz highway pegs, all done in one morning.
 Og_image: https://i.ytimg.com/vi/6k_YO4vh9Sk/maxresdefault.jpg
 
 New bike, first mods.

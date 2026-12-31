@@ -6,7 +6,7 @@ Tags: Privacy
 Slug: impressum
 Status: hidden
 
-# Impressum
+## Impressum {: .un-h1-look }
 
 The Unbound Nomad
 

@@ -1,4 +1,5 @@
 Title: Are You Actually Ready to Ride? What Prepared Riders Do That Most Don't
+Meta_title: Rider Readiness: Are You Ready to Ride? | The Unbound Nomad
 Date: 2026-07-21 06:00
 Author: The Unbound Nomad
 Category: Resources
@@ -27,14 +28,14 @@ Status: published
   text-align:center;
 ">
   <div style="padding:0 2rem;">
-    <h1 style="
+    <h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    ">Are You Actually Ready to Ride?</h1>
+    ">Are You Actually Ready to Ride?</h2>
     <p style="
       margin:0;
       font-size:1.15rem;

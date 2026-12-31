@@ -1,11 +1,12 @@
 Title: Rider Readiness System (2026 Touring Edition)
+Meta_title: Rider Readiness System: Touring Edition | The Unbound Nomad
 Date: 2026-07-18 12:00
 Author: The Unbound Nomad
 Category: Resources
 Tags: Motorcycles, Checklists, Touring, Safety, Packing, Rider Readiness, Digital Product
 Slug: rider-readiness-system
 Status: published
-Description: A premium touring checklist system built to help riders pack smarter, ride safer, and roll out with confidence.
+Description: A premium 2026 Touring Edition checklist system built to help riders pack smarter, ride safer, and roll out with confidence.
 <!-- Summary: A premium touring checklist system built to help riders pack smarter, ride safer, and roll out with confidence. -->
 
 <!-- ========================= -->
@@ -53,14 +54,14 @@ Description: A premium touring checklist system built to help riders pack smarte
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       Rider Readiness System™
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

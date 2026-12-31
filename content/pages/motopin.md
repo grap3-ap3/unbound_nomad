@@ -4,8 +4,8 @@ Date: 2026-11-08 12:00
 Author: The Unbound Nomad
 Slug: motopin
 Status: published
-Meta_title: MotoPin: One-Tap GPS Pins for Motorcycle Riders | The Unbound Nomad
-Description: MotoPin is a one-tap GPS pin app for motorcycle riders. Drop a pin mid-ride, see what's nearby later, group pins by trip, and export to GPX or KML. On Google Play.
+Meta_title: MotoPin: GPS Pins for Motorcycle Riders | The Unbound Nomad
+Description: MotoPin is a one-tap GPS pin app for motorcycle riders. Drop a pin mid-ride, see what's nearby later, group pins by trip, and export to GPX or KML.
 Og_image: images/motopin/feature.jpg
 
 <p style="text-align:center;margin:0 0 1.5rem;">

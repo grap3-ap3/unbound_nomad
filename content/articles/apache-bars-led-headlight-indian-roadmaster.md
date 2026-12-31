@@ -1,11 +1,12 @@
 Title: Indian Roadmaster: Apache Bars and LED Headlight
+Meta_title: Indian Roadmaster Bars and LED Headlight | The Unbound Nomad
 Date: 2026-12-17 18:00
 Author: The Unbound Nomad
 Category: Blog
 Tags: Indian Motorcycle, Gear, YouTube
 Slug: apache-bars-led-headlight-indian-roadmaster
 Status: published
-Description: Round two on my 2026 Indian Roadmaster Dark Horse: KST Kustoms Apache Bagger +6" mid-rise handlebars and an Eagle Lights 7" LED halo headlight, done in the driveway with no shop.
+Description: Round two on my 2026 Indian Roadmaster Dark Horse: KST Kustoms Apache Bagger +6" mid-rise handlebars and an Eagle Lights 7" LED halo headlight.
 Og_image: https://i.ytimg.com/vi/q3L_LZ6m2kE/maxresdefault.jpg
 
 Round two on Tasha.

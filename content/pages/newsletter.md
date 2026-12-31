@@ -6,7 +6,7 @@ Category: Page
 Slug: newsletter
 Status: published
 
-# Get the Unbound Nomad emails
+## Get the Unbound Nomad emails {: .un-h1-look }
 
 About once a month I send route guides, gear notes, trip dates and stories from the road, usually before they reach the blog or social media. No daily noise.
 

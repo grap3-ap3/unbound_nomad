@@ -1,4 +1,5 @@
 Title: 26 Days, 6,000 Miles: What the Road Taught Me
+Meta_title: Route 66: What the Road Taught Me | The Unbound Nomad
 Date: 2026-07-28 08:00
 Author: The Unbound Nomad
 Category: Rides
@@ -51,14 +52,14 @@ Status: published
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       26 Days, 6,000 Miles
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

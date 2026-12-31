@@ -1,11 +1,12 @@
 Title: The High Desert: Page, Monument Valley, and Four Corners
+Meta_title: Route 66 Motorcycle Ride: High Desert | The Unbound Nomad
 Date: 2026-06-30 12:00
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Adventure, Tours, Road Trip, Southwest, Monument Valley
 Slug: route-66-high-desert-part-2
 Status: published
-Description: Navajo Bridge, Horseshoe Bend, Monument Valley, and Four Corners - the ride home through the American Southwest delivered some of the most breathtaking miles of the entire trip.
+Description: Part 2 of my Route 66 ride: Navajo Bridge, Horseshoe Bend, Monument Valley, and Four Corners, the ride home through the American Southwest.
 <!-- Summary: Navajo Bridge, Horseshoe Bend, Monument Valley, and Four Corners - the ride home through the American Southwest delivered some of the most breathtaking miles of the entire trip. -->
 
 <!-- ========================= -->
@@ -53,14 +54,14 @@ Description: Navajo Bridge, Horseshoe Bend, Monument Valley, and Four Corners - 
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       The High Desert
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

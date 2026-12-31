@@ -1,4 +1,5 @@
 Title: History at 70 MPH: Bent's Old Fort, the Santa Fe Trail, and Dodge City
+Meta_title: Route 66 Motorcycle History at 70 MPH | The Unbound Nomad
 Date: 2026-07-14 12:00
 Author: The Unbound Nomad
 Category: Rides
@@ -51,14 +52,14 @@ Status: published
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       History at 70 MPH
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

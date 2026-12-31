@@ -1,4 +1,5 @@
 Title: The Broken Wings Project: Building a Business from the Saddle
+Meta_title: The Broken Wings Project on Route 66 | The Unbound Nomad
 Date: 2026-07-21 06:00
 Author: The Unbound Nomad
 Category: Rides
@@ -51,14 +52,14 @@ Status: published
     color:white;
     padding:0 1rem;
   ">
-    <h1 style="
+    <h2 style="
       margin:0;
       font-size:2.75rem;
       font-weight:700;
       text-shadow:0 4px 12px rgba(0,0,0,0.6);
     ">
       The Broken Wings Project
-    </h1>
+    </h2>
 
     <p style="
       margin:0.8rem 0 0 0;

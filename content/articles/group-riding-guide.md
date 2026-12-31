@@ -1,4 +1,5 @@
 Title: Group Riding Done Right: How to Ride with Others Without Making It Miserable
+Meta_title: Motorcycle Group Riding Done Right | The Unbound Nomad
 Date: 2026-07-17 12:00
 Author: The Unbound Nomad
 Category: Blog
@@ -24,14 +25,14 @@ Status: published
   text-align:center;
 ">
   <div style="padding:0 2rem;">
-    <h1 style="
+    <h2 style="
       margin:0 0 0.75rem;
       font-size:2.6rem;
       font-weight:700;
       color:#ffffff;
       text-shadow:0 4px 12px rgba(0,0,0,0.5);
       line-height:1.2;
-    ">Group Riding Done Right</h1>
+    ">Group Riding Done Right</h2>
     <p style="
       margin:0;
       font-size:1.15rem;
