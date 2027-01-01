@@ -94,6 +94,20 @@
   </div>
   {% endif %}
 
+  {% set rides = articles|selectattr('category.name', 'equalto', 'Rides')|list %}
+  {% set others = rides|rejectattr('slug', 'equalto', article.slug)|list %}
+  {% if others|length >= 3 %}
+  {% set start = (rides.index(article) if article in rides else (articles.index(article) if article in articles else 0)) % others|length %}
+  <section class="more-rides">
+    <h2>More rides</h2>
+    <ul>
+    {% for ride in (others + others)[start:start + 3] %}
+      <li><a href="{{ SITEURL }}/{{ ride.url }}">{{ ride.title }}</a></li>
+    {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   {% include "partial/neighbors.html" %}
 
   {% if article.related_posts %}

@@ -3,6 +3,8 @@ SITENAME = 'The Unbound Nomad'
 SITEURL = 'https://www.unboundnomad.com'
 PATH = 'content'
 OUTPUT_PATH = 'output'
+PLUGIN_PATHS = ['plugins']
+PLUGINS = ['img_attrs']
 STATIC_PATHS = ['images', 'extra']
 
 EXTRA_PATH_METADATA = {

@@ -495,3 +495,9 @@ main article h2.un-h1-look {
   font-size: 2.4em;
   margin: 0.67em 0;
 }
+
+
+/* Images carry width/height attributes (plugins/img_attrs.py); keep their proportions. */
+:where(img) { height: auto; }
+
+.more-rides h2 { font-size: 1.25em; }
