@@ -78,6 +78,10 @@ Designated US 129, the road is bordered by the Great Smoky Mountains and the Che
 
 ---
 
+<p style="font-size:0.95rem; margin-top:0.3rem;">
+  Newer post: <a href="{filename}/articles/tail-of-the-dragon-2026.md">Tail of the Dragon 2026: Three Days, Four States, One Dragon</a>
+</p>
+
 ## Interested in This Ride?
 
 <p style="margin:1rem 0 1.25rem 0;">

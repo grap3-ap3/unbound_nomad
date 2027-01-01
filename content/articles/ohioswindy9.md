@@ -28,6 +28,8 @@ Tripple Nickel|91.5 miles|:|2.25 hours|
   <a href="{filename}/pages/windy9-guide.md" class="un-btn">Get the free Windy 9 guide</a>
 </p>
 
+More on the Windy 9: [Ohio's Windy 9: A Rider's Guide to Southeast Ohio's Greatest Roads]({filename}/articles/ohios-windy-9-riders-guide.md) and [The Triple Nickel quick card](/extra/triple-nickel-card.pdf).
+
 ## Interested in This Ride?
 
 <p style="margin:1rem 0 1.25rem 0;">

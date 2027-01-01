@@ -196,5 +196,7 @@ No algorithms. No generic Google routes. Just real planning from a real rider.
 
 Want this planned for your dates? [Concierge trip planning]({filename}/pages/concierge-trip-planning.md) builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
 
+More on the Windy 9: [Ohio's Windy 9 Tour]({filename}/articles/ohioswindy9.md), [Ohio's Windy 9: Free Rider's Guide]({filename}/pages/windy9-guide.md) and [The Triple Nickel quick card](/extra/triple-nickel-card.pdf).
+
 **- Phil**
 The Unbound Nomad
