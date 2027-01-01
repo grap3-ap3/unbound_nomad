@@ -93,3 +93,7 @@ Designated US 129, the road is bordered by the Great Smoky Mountains and the Che
   When you reach out, mention <strong>“Tail of the Dragon Tour”</strong> and let me know your
   approximate dates, starting point, and how many riders you expect.
 </p>
+
+<p style="font-size:0.95rem; margin-top:0.3rem;">
+  Want a route plan built for your own trip? <a href="{filename}/pages/concierge-trip-planning.md">Concierge trip planning</a> builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
+</p>
