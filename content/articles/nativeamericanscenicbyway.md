@@ -97,3 +97,7 @@ Follow the rugged, underdeveloped terrain of the Native American Scenic Byway an
 <p style="font-size:0.95rem; margin-top:0.3rem;">
   Want this planned for your dates? <a href="{filename}/pages/concierge-trip-planning.md">Concierge trip planning</a> builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
 </p>
+
+<p style="font-size:0.95rem; margin-top:0.3rem;">
+  MotoPin is the app I built for my own rides. See a fuel stop or an overlook worth remembering? Tap once and it saves exactly where you are. <a href="{filename}/pages/motopin.md">MotoPin for Android</a>
+</p>
