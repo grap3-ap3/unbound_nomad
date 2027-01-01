@@ -194,5 +194,7 @@ No algorithms. No generic Google routes. Just real planning from a real rider.
 
 *Ride well. Stay present. See you out there.*
 
+Want this planned for your dates? [Concierge trip planning]({filename}/pages/concierge-trip-planning.md) builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
+
 **- Phil**
 The Unbound Nomad

@@ -172,6 +172,8 @@ Access the downloads here:
 
 **[Go to Rider Resources and Downloads →](/pages/resources.html)**
 
+**[View &amp; Download from the Unbound Nomad Store →](https://unboundnomad.gumroad.com/l/cdjnca)**
+
 ---
 
 Ride unrestricted.  

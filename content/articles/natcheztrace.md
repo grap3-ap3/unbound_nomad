@@ -95,3 +95,7 @@ This package starts in Nashville, Tennessee, and takes riders along the trace to
   When you reach out, mention <strong>“Natchez Trace Tour”</strong> and let me know your
   approximate dates, starting point, and how many riders you expect.
 </p>
+
+<p style="font-size:0.95rem; margin-top:0.3rem;">
+  Want this planned for your dates? <a href="{filename}/pages/concierge-trip-planning.md">Concierge trip planning</a> builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
+</p>
