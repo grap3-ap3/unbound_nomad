@@ -8,7 +8,7 @@ Status: published
 
 ## Get the Unbound Nomad emails {: .un-h1-look }
 
-About once a month I send route guides, gear notes, trip dates and stories from the road, usually before they reach the blog or social media. No daily noise.
+About twice a month I send route guides, gear notes, trip dates and stories from the road, usually before they reach the blog or social media. No daily noise.
 
 Sign up below. You'll get an email asking you to confirm, then you're on the list. Unsubscribe any time.
 

@@ -50,7 +50,7 @@
   {% if article.category|string in ['Rides', 'Blog', 'Resources'] and article.slug != 'impressum' and 'ml-embedded' not in article.content %}
     {% if article.category|string == 'Rides' %}
       {% set signup_heading = 'Get the next ride guide by email' %}
-      {% set signup_intro = 'About once a month: route guides, gear notes and trip dates, before they reach the blog. Unsubscribe any time.' %}
+      {% set signup_intro = 'About twice a month: route guides, gear notes and trip dates, before they reach the blog. Unsubscribe any time.' %}
     {% endif %}
     {% include "partial/signup.html" %}
   {% endif %}

@@ -134,7 +134,7 @@ By incorporating these tips into your rainy day riding routine, you'll be better
 
 If you have questions about preparing for a ride, gear, or conditions, I’m always happy to help you think it through.
 
-Before a long trip, the <a href="{filename}/pages/resources.md">Rider Readiness System</a> (2026 Touring Edition) is a checklist system for packing and pre-ride checks.
+Before a long trip, the <a href="{filename}/pages/resources.md">Rider Readiness System</a> is a checklist system for packing and pre-ride checks.
 
 <p style="margin:1rem 0 1.25rem 0;">
   <a href="{filename}/pages/booking.md"
