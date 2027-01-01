@@ -7,6 +7,7 @@ Tags: Motorcycles, Group Riding, Safety, Tips, Technique
 Slug: group-riding-guide
 Status: published
 Description: Group Riding Done Right: how to ride with others without making it miserable, and what makes a well-run group ride genuinely great.
+Og_image: images/dragon2026/hero.jpg
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->
