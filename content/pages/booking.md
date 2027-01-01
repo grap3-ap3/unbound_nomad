@@ -1,4 +1,5 @@
 Title: Book a Ride
+Meta_title: Book a Ride
 Order: 04
 Slug: booking
 Status: published

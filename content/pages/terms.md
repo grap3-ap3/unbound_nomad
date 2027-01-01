@@ -1,4 +1,5 @@
 Title: Terms of Service
+Meta_title: Terms of Service
 Date: 2026-11-08 12:00
 Author: The Unbound Nomad
 Category: Page

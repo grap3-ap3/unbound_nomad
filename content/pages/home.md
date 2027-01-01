@@ -1,4 +1,5 @@
 Title: The Unbound Nomad
+Meta_title: The Unbound Nomad
 Description: Stop searching. Start riding. If you’ve ever wished someone would just plan the perfect motorcycle trip, you just found your guide. Custom routes and rides.
 Date: 2025-12-07
 Slug: index
