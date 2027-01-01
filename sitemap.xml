@@ -52,6 +52,10 @@
     <lastmod>2026-01-01</lastmod>
   </url>
   <url>
+    <loc>https://unboundnomad.com/pages/ride-finder.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://unboundnomad.com/pages/windy9-guide.html</loc>
   </url>
   <url>
@@ -189,5 +193,14 @@
   <url>
     <loc>https://unboundnomad.com/blog/stay-safe-ride-hard.html</loc>
     <lastmod>2023-03-19</lastmod>
+  </url>
+  <url>
+    <loc>https://unboundnomad.com/category/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://unboundnomad.com/category/resources.html</loc>
+  </url>
+  <url>
+    <loc>https://unboundnomad.com/category/rides.html</loc>
   </url>
 </urlset>
