@@ -112,3 +112,5 @@ Every ride post on The Unbound Nomad, grouped by the state it names. Rides that 
 - [Sturgis Motorcycle Rally](/blog/sturgis-motorcycle-rally.html)
 - [Tail of the Dragon Tour](/blog/tail-of-the-dragon-tour.html)
 - [Yellowstone National Park Tour](/blog/yellowstone-national-park-tour.html)
+
+Want the route built for you, or giving a ride as a gift? See [Concierge Trip Planning](/pages/concierge-trip-planning.html) and [gift certificates](/pages/gift-certificates.html).

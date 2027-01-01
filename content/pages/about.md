@@ -165,6 +165,8 @@ If you’re ready to start planning your next ride - or just want to talk throug
   </a>
 </p>
 
+Want the route built for you, or giving a ride as a gift? See [Concierge Trip Planning](/pages/concierge-trip-planning.html) and [gift certificates](/pages/gift-certificates.html).
+
 Prefer social?
 
 - **Instagram:** [@unbound_nomad](https://instagram.com/unbound_nomad)  

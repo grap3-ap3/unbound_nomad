@@ -12,3 +12,5 @@ Tell me what kind of ride you’re looking for. Bring the route or destination y
      data-fallback="https://form.jotform.com/240327747576162">Loading the booking form…</div>
 <script type="text/javascript" src="https://form.jotform.com/jsform/240327747576162"></script>
 <noscript><a href="https://form.jotform.com/240327747576162">Open the booking form</a></noscript>
+
+Want the route built for you, or giving a ride as a gift? See [Concierge Trip Planning](/pages/concierge-trip-planning.html) and [gift certificates](/pages/gift-certificates.html).

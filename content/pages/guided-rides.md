@@ -138,3 +138,5 @@ When you reach out, tell me:
 - roughly when and where you'd like to ride
 
 From there, I'll build the right run for you.
+
+Want the route built for you, or giving a ride as a gift? See [Concierge Trip Planning](/pages/concierge-trip-planning.html) and [gift certificates](/pages/gift-certificates.html).

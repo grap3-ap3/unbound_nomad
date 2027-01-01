@@ -170,6 +170,8 @@ Check back here as new resources are released.
 
 ---
 
+Want the route built for you, or giving a ride as a gift? See [Concierge Trip Planning](/pages/concierge-trip-planning.html) and [gift certificates](/pages/gift-certificates.html).
+
 Ride unrestricted.  
 Ride unencumbered.  
 Ride unbound.

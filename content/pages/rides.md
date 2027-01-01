@@ -167,3 +167,5 @@ When you reach out, it helps to include:
 - Any must-see roads or general preferences (pace, scenery, mileage)  
 
 From there, I’ll help you dial in the right ride and lock in your spot.
+
+Want the route built for you, or giving a ride as a gift? See [Concierge Trip Planning](/pages/concierge-trip-planning.html) and [gift certificates](/pages/gift-certificates.html).
