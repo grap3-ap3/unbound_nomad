@@ -56,4 +56,6 @@ Worth every curve.
 
 Gift certificates for motorcycle trip plans and Micro-Adventures: [Gift a Ride or a Trip Plan]({filename}/pages/gift-certificates.md)
 
+Want this planned for your dates? [Concierge trip planning]({filename}/pages/concierge-trip-planning.md) builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
+
 **RIDE • EXPLORE • REMEMBER**
