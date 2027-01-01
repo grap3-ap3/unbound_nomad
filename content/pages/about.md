@@ -95,7 +95,7 @@ And what I came back to was simple:
 
 ## The 2026 Pivot: Ride More. Plan Less.
 
-2026 marks a focused relaunch of The Unbound Nomad - one built around clarity, simplicity, and purpose.
+2026 marked a focused relaunch of The Unbound Nomad - one built around clarity, simplicity, and purpose.
 
 Two offerings now define the brand:
 
