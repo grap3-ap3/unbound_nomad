@@ -77,6 +77,10 @@
   <div>
     {{ body }}
   </div>
+  {# Ride posts: short link to the newsletter page, unless the post already has one #}
+  {% if article.category|string == 'Rides' and 'pages/newsletter' not in article.content %}
+    <p class="un-newsletter-link">Route guides, gear notes and trip dates, about twice a month: <a href="{{ SITEURL }}/pages/newsletter.html">get the next ride guide by email</a>.</p>
+  {% endif %}
   <div class="tag-cloud">
     <p>
       {% if article.tags %}

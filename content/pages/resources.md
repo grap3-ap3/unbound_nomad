@@ -76,6 +76,7 @@ New resources, route guides, and tools get announced to the newsletter first - b
 No spam. No daily noise. Just the good stuff, when there's something worth sending.
 
 <div class="ml-embedded" data-form="Mpv8Be"></div>
+<p class="un-signup-fallback">Form not loading? <a href="https://preview.mailerlite.io/forms/2361646/191797574454216064/share" target="_blank" rel="noopener" style="color:#660099;">Sign up here</a>.</p>
 
 ---
 
