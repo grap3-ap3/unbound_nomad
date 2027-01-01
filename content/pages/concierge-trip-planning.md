@@ -209,3 +209,5 @@ From there, I’ll put together a plan that feels like it was built specifically
 because it was.
 
 **Know a rider who'd love this?** Trip plans make a great gift. [Gift certificates](gift-certificates.html)
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Concierge Trip Planning", "provider": {"@type": "Organization", "name": "The Unbound Nomad"}, "offers": [{"@type": "Offer", "name": "The Road Map", "price": "75", "priceCurrency": "USD"}, {"@type": "Offer", "name": "The Journey Plan", "price": "150", "priceCurrency": "USD"}, {"@type": "Offer", "name": "The Full-Throttle Plan", "price": "250", "priceCurrency": "USD"}]}</script>

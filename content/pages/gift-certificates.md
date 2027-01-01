@@ -71,3 +71,5 @@ Guided Micro-Adventures, ridden in the 2027 season. See [Micro-Adventures](micro
 - Micro-Adventure dates are set together and depend on weather. We'll reschedule rather than ride in unsafe conditions.
 - Every rider on a guided ride signs a Participant Agreement before the ride.
 - Questions? Email unboundnomad@unboundnomad.com.
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "The Road Map", "offers": {"@type": "Offer", "price": "75", "priceCurrency": "USD"}}, {"@type": "Product", "name": "The Journey Plan", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "USD"}}, {"@type": "Product", "name": "The Full-Throttle Plan", "offers": {"@type": "Offer", "price": "250", "priceCurrency": "USD"}}, {"@type": "Product", "name": "Half-Day Micro-Adventure", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "USD"}}, {"@type": "Product", "name": "Full-Day Micro-Adventure", "offers": {"@type": "Offer", "price": "275", "priceCurrency": "USD"}}]}</script>
