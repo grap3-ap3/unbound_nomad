@@ -85,11 +85,11 @@ I've been planning longer rides than this my whole riding life. But this one is 
 
 ## The Year
 
-Route 66 turns 100 this year.
+Route 66 turned 100 in 2026.
 
 The road was commissioned on November 11, 1926. A hundred years ago, it connected Chicago to Los Angeles across 2,400 miles of American landscape that most people had never seen and would never otherwise cross. It became the road that carried people west during the Dust Bowl. The road soldiers came home on. The road that motorcycle culture in this country grew up alongside.
 
-Indian Motorcycle turns 125 this year.
+Indian Motorcycle turned 125 in 2026.
 
 Founded in 1901, Indian is the oldest American motorcycle manufacturer. Before there was a Route 66, Indian motorcycles were already being ridden across this country on roads that barely deserved the name. The machines that helped build the culture we ride in today.
 
