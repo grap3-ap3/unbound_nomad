@@ -30,7 +30,7 @@
       {{ body|replace('<!-- signup -->', signup_box) if '<!-- signup -->' in body else body ~ signup_box }}
     {% else %}
       {{ body }}
-      {% if page.slug in ['gear', 'about', 'micro-adventures'] %}
+      {% if page.slug in ['gear', 'about', 'micro-adventures', 'concierge-trip-planning', 'gift-certificates', 'guided-rides', 'rides'] %}
         {% include "partial/signup.html" %}
       {% endif %}
     {% endif %}

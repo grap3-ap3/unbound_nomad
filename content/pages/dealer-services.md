@@ -4,7 +4,7 @@ Author: The Unbound Nomad
 Category: Page
 Slug: dealer-services
 Status: hidden
-Description: A monthly video service for powersports dealers from The Unbound Nomad: one filming visit, four finished vertical videos a month in your dealership's own style, a caption for each, and a one-page monthly report.
+Description: A monthly video service for powersports dealers: one filming visit, four finished vertical videos in your dealership's style, and a caption for each.
 
 *Real video for your dealership, finished and ready to post.*
 
