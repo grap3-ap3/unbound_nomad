@@ -99,3 +99,7 @@ This package includes 1-4 days ride time to the rally, 9 days of the Ohio Bike W
 <p style="font-size:0.95rem; margin-top:0.3rem;">
   Want this planned for your dates? <a href="{filename}/pages/concierge-trip-planning.md">Concierge trip planning</a> builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
 </p>
+
+<p style="font-size:0.95rem; margin-top:0.3rem;">
+  Gift certificates for motorcycle trip plans and Micro-Adventures: <a href="{filename}/pages/gift-certificates.md">Gift a Ride or a Trip Plan</a>
+</p>

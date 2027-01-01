@@ -160,3 +160,5 @@ they just keep moving forward.
 They ride on.
 
 Planning a ride of your own? See [Guided Rides]({filename}/pages/guided-rides.md) or [Concierge Trip Planning]({filename}/pages/concierge-trip-planning.md).
+
+Gift certificates for motorcycle trip plans and Micro-Adventures: [Gift a Ride or a Trip Plan]({filename}/pages/gift-certificates.md)

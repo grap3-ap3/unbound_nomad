@@ -144,5 +144,7 @@ More on that when I get back. Right now, I've got a bike to finish packing.
 
 *Ride well. Stay present. See you out there.*
 
+Gift certificates for motorcycle trip plans and Micro-Adventures: [Gift a Ride or a Trip Plan]({filename}/pages/gift-certificates.md)
+
 **- Phil**
 The Unbound Nomad

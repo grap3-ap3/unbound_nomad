@@ -99,3 +99,7 @@ This package starts in Rockfish Gap, Virginia, and takes riders along the the pa
 <p style="font-size:0.95rem; margin-top:0.3rem;">
   Want a route plan built for your own trip? <a href="{filename}/pages/concierge-trip-planning.md">Concierge trip planning</a> builds a rideable plan with the best roads, fuel stops, and bike-friendly stays.
 </p>
+
+<p style="font-size:0.95rem; margin-top:0.3rem;">
+  Gift certificates for motorcycle trip plans and Micro-Adventures: <a href="{filename}/pages/gift-certificates.md">Gift a Ride or a Trip Plan</a>
+</p>

@@ -166,3 +166,5 @@ I'll be asking.
 *This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 6 of 6. Start from the beginning with [Part 1.](https://unboundnomad.com/blog/route-66-end-to-end-part-1.html#route-66-end-to-end-part-1)*
 
 Planning a ride of your own? See [Guided Rides]({filename}/pages/guided-rides.md) or [Concierge Trip Planning]({filename}/pages/concierge-trip-planning.md).
+
+Gift certificates for motorcycle trip plans and Micro-Adventures: [Gift a Ride or a Trip Plan]({filename}/pages/gift-certificates.md)

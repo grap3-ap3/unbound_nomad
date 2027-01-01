@@ -197,3 +197,5 @@ The road gives back what you're willing to notice.
 *This ride was a 26-day motorcycle journey from Delaware, Ohio to Huntington Beach, California and back. This is Part 4 of a 6-part series. [Read Part 3 here.](https://unboundnomad.com/blog/route-66-durango-rendezvous-part-3.html#route-66-durango-rendezvous-part-3)*
 
 Planning a ride of your own? See [Guided Rides]({filename}/pages/guided-rides.md) or [Concierge Trip Planning]({filename}/pages/concierge-trip-planning.md).
+
+Gift certificates for motorcycle trip plans and Micro-Adventures: [Gift a Ride or a Trip Plan]({filename}/pages/gift-certificates.md)

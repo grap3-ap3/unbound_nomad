@@ -54,4 +54,6 @@ The full trip video is coming to [YouTube](https://www.youtube.com/channel/UCSwq
 
 Worth every curve.
 
+Gift certificates for motorcycle trip plans and Micro-Adventures: [Gift a Ride or a Trip Plan]({filename}/pages/gift-certificates.md)
+
 **RIDE • EXPLORE • REMEMBER**
