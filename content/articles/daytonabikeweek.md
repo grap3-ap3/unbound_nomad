@@ -1,10 +1,12 @@
 Title: Daytona Bike Week
+Meta_title: Daytona Bike Week
 Date: 2024-01-14 13:35
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: daytona-bike-week
 Status: published
+Description: Daytona Bike Week: a 10-day motorcycle rally running March 5-14, 2027, with beaches, parks, outdoor dining and scenic rides around Daytona Beach.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

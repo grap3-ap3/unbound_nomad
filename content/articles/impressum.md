@@ -1,10 +1,12 @@
 Title: Impressum
+Meta_title: Impressum
 Date: 2024-01-21 10:40
 Author: The Unbound Nomad
 Category: Blog
 Tags: Privacy
 Slug: impressum
 Status: hidden
+Description: Legal notice and contact information for The Unbound Nomad brand.
 
 ## Impressum {: .un-h1-look }
 

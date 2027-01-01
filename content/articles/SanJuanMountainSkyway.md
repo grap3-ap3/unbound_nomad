@@ -1,10 +1,12 @@
 Title: San Juan Mountain Skyway Tour
+Meta_title: San Juan Mountain Skyway Tour
 Date: 2024-01-13 20:04
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: san-juan-mountain-skyway-tour
 Status: published
+Description: San Juan Mountain Skyway Tour: a loop from Durango that can be done in one day or split into three days of riding through Trimble and Hermosa.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

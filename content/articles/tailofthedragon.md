@@ -1,10 +1,12 @@
 Title: Tail of the Dragon Tour
+Meta_title: Tail of the Dragon Tour
 Date: 2024-01-14 11:45
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: tail-of-the-dragon-tour
 Status: published
+Description: Tail of the Dragon Tour: US 129 through the Great Smoky Mountains and Cherokee National Forest, with no intersecting roads or driveways.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

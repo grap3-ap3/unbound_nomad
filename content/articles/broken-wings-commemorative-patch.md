@@ -1,10 +1,12 @@
 Title: The Broken Wings Commemorative Patch
+Meta_title: The Broken Wings Commemorative Patch
 Date: 2026-08-25 08:00
 Author: The Unbound Nomad
 Category: Blog
 Tags: Motorcycles, Broken Wings, Patch, Community, Safety
 Slug: broken-wings-commemorative-patch
 Status: published
+Description: The Broken Wings Commemorative Patch, for the riders who went down and the ones who got back up.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

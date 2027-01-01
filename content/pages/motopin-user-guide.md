@@ -1,4 +1,5 @@
 Title: MotoPin User Guide
+Meta_title: MotoPin User Guide
 Date: 2026-10-03
 Modified: 2026-11-08
 Author: The Unbound Nomad
@@ -7,6 +8,7 @@ Tags: MotoPin
 Slug: motopin-user-guide
 Status: hidden
 Summary: How to use MotoPin, the one-tap GPS pin-drop app for motorcycle rides: dropping pins, trips, import and export, backups, and MotoPin Pro.
+Description: MotoPin User Guide: how to use the one-tap GPS pin-drop app for motorcycle rides, including dropping pins, trips, backups and MotoPin Pro.
 
 *This guide covers MotoPin 1.1.*
 

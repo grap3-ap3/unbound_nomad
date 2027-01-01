@@ -1,10 +1,12 @@
 Title: Marblehead & Put-in-Bay
+Meta_title: Marblehead & Put-in-Bay
 Date: 2024-01-13 20:14
 Author: The Unbound Nomad
 Category: Blog
 Tags: Motorcycles, Lifestyle
 Slug: marblehead-and-put-in-bay
 Status: draft
+Description: Marblehead and Put-in-Bay: a 35-mile ride on the Marblehead Peninsula, home to the Marblehead Lighthouse on Lake Erie.
 
 35 mi 
 1h 

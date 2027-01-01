@@ -1,4 +1,5 @@
 Title: Just the Next Mile: Delivery Day
+Meta_title: Just the Next Mile: Delivery Day
 Date: 2026-10-08 18:00
 Author: The Unbound Nomad
 Category: Blog

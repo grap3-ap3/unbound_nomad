@@ -1,10 +1,12 @@
 Title: Beartooth Highway Tour
+Meta_title: Beartooth Highway Tour
 Date: 2024-01-14 11:45
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: beartooth-highway-tour
 Status: published
+Description: Beartooth Highway Tour: an All-American Road on U.S. Route 212 between Red Lodge, Montana and the Northeast entrance of Yellowstone National Park.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

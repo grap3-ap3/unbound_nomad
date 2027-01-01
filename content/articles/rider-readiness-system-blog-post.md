@@ -6,6 +6,7 @@ Category: Resources
 Tags: Motorcycle Safety, Touring, Preparation, Checklists, Rider Readiness
 Slug: are-you-ready-to-ride-rider-readiness-system
 Status: published
+Description: Are you actually ready to ride? What prepared riders do that most don't: gear, tire pressure and a plan for trouble far from a dealership.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

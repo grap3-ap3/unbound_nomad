@@ -1,10 +1,12 @@
 Title: Natchez Trace Tour
+Meta_title: Natchez Trace Tour
 Date: 2024-01-13 20:55
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: natchez-trace-tour
 Status: published
+Description: Natchez Trace Tour: a one-day ride on the historic forest trail that runs about 440 miles from Nashville, Tennessee to Natchez, Mississippi.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

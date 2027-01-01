@@ -6,6 +6,7 @@ Category: Rides
 Tags: Motorcycles, Adventure, Road Trip, Business, Broken Wings, Entrepreneurship
 Slug: route-66-broken-wings-part-5
 Status: published
+Description: Part 5 of the Route 66 series: building the Broken Wings Project from the saddle, launched from a casino parking lot in southern Colorado.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

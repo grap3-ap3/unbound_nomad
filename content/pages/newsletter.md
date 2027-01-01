@@ -1,10 +1,12 @@
 Title: Newsletter
+Meta_title: Newsletter
 Order: 06
 Date: 2026-07-07
 Author: The Unbound Nomad
 Category: Page
 Slug: newsletter
 Status: published
+Description: Get the Unbound Nomad emails: about twice a month, route guides, gear notes, trip dates and stories from the road.
 
 ## Get the Unbound Nomad emails {: .un-h1-look }
 

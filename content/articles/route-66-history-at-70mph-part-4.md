@@ -6,6 +6,7 @@ Category: Rides
 Tags: Motorcycles, Adventure, Road Trip, Kansas, Colorado, History, Route 66
 Slug: route-66-history-at-70mph-part-4
 Status: published
+Description: History at 70 MPH: Bent's Old Fort, the Santa Fe Trail and Dodge City, where the southern plains still carry marks from the old trail.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

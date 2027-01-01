@@ -1,10 +1,12 @@
 Title: Ohio Bike Week
+Meta_title: Ohio Bike Week
 Date: 2024-01-14 13:35
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: ohio-bike-week
 Status: published
+Description: Ohio Bike Week: the Midwest's largest motorcycle rally, May 29 to June 5, 2027, with live bands, rides, vendors and food.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

@@ -1,10 +1,12 @@
 Title: Ohio's Windy 9 Tour
+Meta_title: Ohio's Windy 9 Tour
 Date: 2024-01-13 20:43
 Author: The Unbound Nomad
 Category: Blog
 Tags: Motorcycles, Lifestyle
 Slug: ohios-windy-9-tour
 Status: published
+Description: Ohio's Windy 9 Tour: nine routes and one great destination, with curves and elevation change from Athens, Ohio, including the Triple Nickel.
 
 9 Thrilling Routes, 1 Great Destination. Ohio’s Windy 9 is a motorcycling destination comprised of 9 routes. Eight begin and end in Athens, Ohio, and the ninth, the Triple Nickel, runs one way from Athens. The abundance of curves and elevation change along these roads make this a popular destination for motorcyclists. This route can be customized to fit the time you have available so come for 1, ride all 9, or let The Unbound Nomad create a customized package just for you!
 <br>

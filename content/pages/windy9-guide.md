@@ -1,8 +1,10 @@
 Title: Ohio's Windy 9: Free Rider's Guide
+Meta_title: Ohio's Windy 9: Free Rider's Guide
 Order: 10
 Slug: windy9-guide
 Status: published
 Summary: A free rider's guide to all nine of Ohio's Windy 9 motorcycle routes - written by Phil, The Unbound Nomad, from personal saddle time on every mile.
+Description: Ohio's Windy 9 rider's guide: nine routes, about 800 miles of southeast Ohio's finest roads, profiled from personal saddle time.
 
 <!-- Hero CTA Band -->
 <div style="text-align:center;padding:2rem 1rem;background:linear-gradient(135deg,#1a0028 0%,#2d0050 100%);margin:0 -1rem 2.5rem;border-radius:6px;">

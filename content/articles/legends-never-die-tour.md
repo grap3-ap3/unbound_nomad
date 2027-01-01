@@ -1,4 +1,5 @@
 Title: Legends Never Die Tour
+Meta_title: Legends Never Die Tour
 Date: 2025-12-26 12:00
 Author: The Unbound Nomad
 Category: Rides

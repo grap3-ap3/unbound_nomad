@@ -1,10 +1,12 @@
 Title: MotoPin Privacy Policy
+Meta_title: MotoPin Privacy Policy
 Date: 2026-09-30 22:24
 Author: The Unbound Nomad
 Category: Page
 Tags: Privacy, MotoPin
 Slug: motopin-privacy-policy
 Status: hidden
+Description: MotoPin privacy policy: what information the motorcycle GPS pin-drop app collects, how it is used, and the choices you have.
 
 Last updated: 11/19/2026
 

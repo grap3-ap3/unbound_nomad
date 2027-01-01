@@ -6,6 +6,7 @@ Category: Blog
 Tags: Motorcycles, Route 66, Indian Motorcycle, Adventure, Legends Never Die Tour
 Slug: legends-never-die-im-riding-it
 Status: published
+Description: I'm riding Route 66 in four days: a 27-day, 5,587-mile trip from Chicago to the Pacific and back, home to Ohio in late June.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

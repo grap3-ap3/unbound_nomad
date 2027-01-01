@@ -1,10 +1,12 @@
 Title: Cherohala Skyway Tour
+Meta_title: Cherohala Skyway Tour
 Date: 2024-01-14 11:45
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: cherohalaskyway-tour
 Status: published
+Description: Cherohala Skyway Tour: a mountain highway completed in 1996 after some thirty-four years of planning, winding up and over 5,400 foot mountains.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

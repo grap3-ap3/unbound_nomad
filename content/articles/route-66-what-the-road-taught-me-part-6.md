@@ -6,6 +6,7 @@ Category: Rides
 Tags: Motorcycles, Adventure, Road Trip, Route 66, Reflection
 Slug: route-66-what-the-road-taught-me-part-6
 Status: published
+Description: 26 Days, 6,175 Miles: Delaware, Ohio to Huntington Beach, California and back, with a week in southern Colorado and two days in Dodge City.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

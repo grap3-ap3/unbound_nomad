@@ -1,10 +1,12 @@
 Title: Native American Scenic Byway Tour
+Meta_title: Native American Scenic Byway Tour
 Date: 2024-01-13 20:58
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: native-american-scenic-byway-tour
 Status: published
+Description: Native American Scenic Byway Tour: rugged terrain and views of the Missouri River on a north-south route through central South Dakota.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

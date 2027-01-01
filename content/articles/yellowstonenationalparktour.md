@@ -1,10 +1,12 @@
 Title: Yellowstone National Park Tour
+Meta_title: Yellowstone National Park Tour
 Date: 2024-01-14 12:56
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: yellowstone-national-park-tour
 Status: published
+Description: Yellowstone National Park Tour: a ride through the park established March 1, 1872, with hydrothermal features and wildlife in an intact ecosystem.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

@@ -1,10 +1,12 @@
 Title: Blue Ridge Parkway Tour
+Meta_title: Blue Ridge Parkway Tour
 Date: 2024-01-14 14:15
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: blue-ridge-parkway-tour
 Status: published
+Description: Blue Ridge Parkway Tour: a 469-mile National Parkway and All-American Road through Virginia and North Carolina, noted for its scenic beauty.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

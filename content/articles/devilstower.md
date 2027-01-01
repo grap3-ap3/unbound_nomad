@@ -1,10 +1,12 @@
 Title: Devil's Tower Tour
+Meta_title: Devil's Tower Tour
 Date: 2024-01-13 20:55
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: devils-tower-tour
 Status: published
+Description: Devil's Tower Tour: a ride from Sturgis, South Dakota to Devils Tower in Wyoming and back, with long sweeping curves through mountains and meadows.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

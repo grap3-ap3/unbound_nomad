@@ -1,10 +1,12 @@
 Title: Badlands Tour
+Meta_title: Badlands Tour
 Date: 2024-01-13 20:55
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: badlands-tour
 Status: published
+Description: Badlands Tour: 182 miles through stone pillars, rugged mountains and layered formations carved by time, with chiseled spires and jagged buttes.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

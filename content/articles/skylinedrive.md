@@ -1,10 +1,12 @@
 Title: Skyline Drive Tour
+Meta_title: Skyline Drive Tour
 Date: 2024-01-14 11:45
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: skyline-drive-tour
 Status: published
+Description: Skyline Drive Tour: a 105-mile National Scenic Byway along the crest of the Blue Ridge Mountains, from Front Royal to Waynesboro.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

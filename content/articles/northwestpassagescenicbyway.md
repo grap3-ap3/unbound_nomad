@@ -1,10 +1,12 @@
 Title: Northwest Passage Scenic Byway Tour
+Meta_title: Northwest Passage Scenic Byway Tour
 Date: 2024-01-13 20:08
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: northwest-passage-scenic-byway-tour
 Status: published
+Description: Northwest Passage Scenic Byway Tour: Idaho's longest byway, following the route Lewis and Clark navigated through north-central Idaho.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

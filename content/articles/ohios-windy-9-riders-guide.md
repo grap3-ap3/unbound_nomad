@@ -6,6 +6,7 @@ Category: Rides
 Tags: Motorcycles, Ohio, Windy 9, Route Planning, Adventure, Tours
 Slug: ohios-windy-9-riders-guide
 Status: published
+Description: A rider's guide to Ohio's Windy 9: nine routes through southeast Ohio's Appalachian foothills, most starting and ending in Athens.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->

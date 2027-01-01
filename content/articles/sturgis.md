@@ -1,10 +1,12 @@
 Title: Sturgis Motorcycle Rally
+Meta_title: Sturgis Motorcycle Rally
 Date: 2024-01-14 13:35
 Author: The Unbound Nomad
 Category: Rides
 Tags: Motorcycles, Lifestyle, Adventure, Tours
 Slug: sturgis-motorcycle-rally
 Status: published
+Description: Sturgis Motorcycle Rally: 10 days and nights of riding, food and music, with the 87th rally running August 6-15, 2027.
 
 <!-- ========================= -->
 <!--      CINEMATIC HERO       -->
