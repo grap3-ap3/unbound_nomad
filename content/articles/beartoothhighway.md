@@ -80,6 +80,27 @@ As it winds its way between the northeastern entrance of Yellowstone National Pa
 With 20 peaks over 12,000 feet in elevation (including Granite Peak, Montana’s highest at 12,799 feet), the Beartooth Mountains lie within the 943,377-acre Absaroka-Beartooth Wilderness. Grizzly and black bears make their home here, as do elk, deer, moose, bighorn sheep, Rocky Mountain goats, mountain lions and bobcats. With over 950 alpine lakes and hundreds of miles of trails, these mountains offer ample opportunities for recreation – much of it accessible from the Beartooth Highway.
 
 
+## When to ride
+
+- The highway typically opens on the Friday of Memorial Day weekend and closes in mid-October.
+- Projected 2027 dates from the National Park Service: May 28 to October 11, 2027. The closing date is subject to change.
+- Chief Joseph Scenic Byway (WY-296) has the same projected 2027 dates.
+
+## Closures and road status
+
+- Because of the high elevation, weather can close the road temporarily at any point in the season, including summer.
+- Check the MDT 511 map (511mt.net) and Wyoming DOT before you go.
+
+## Fuel
+
+- Cooke City Sinclair, 115 Main Street, Cooke City, MT, has 24-hour credit card pumps.
+- Consider filling up before leaving Red Lodge.
+
+## Stops
+
+- Cooke City is the verified stop for fuel (Cooke City Sinclair, 115 Main Street, 24-hour credit card pumps).
+- From near Cooke City, you can take the Chief Joseph Scenic Byway (WY-296) toward Cody; it shares the same projected 2027 dates (May 28 to October 11, 2027). Dates are subject to change, so check with Wyoming DOT.
+
 ---
 
 ## Interested in This Ride?

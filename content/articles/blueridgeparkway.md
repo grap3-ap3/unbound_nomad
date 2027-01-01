@@ -20,7 +20,7 @@ Status: published
 ">
 
   <!-- Background Image -->
-  <img src="{static}/images/natchezTrace.jpg"
+  <img src="{static}/images/blueridgeParkway.jpg"
        alt="Blue Ridge Parkway Tour Hero"
        style="
          width:100%;
@@ -77,6 +77,26 @@ The Blue Ridge Parkway is a National Parkway and All-American Road in the United
  
 This package starts in Rockfish Gap, Virginia, and takes riders along the the parkway to Ravensford, North Carolina. All fuel stops are planned along the way and fuel costs are included in the package, you simply pull up to the pump and fill your tank! Food options are set before the adventure begins which means you don't have to think about where to eat that next meal because it's already been decided! Your lodging and accommodation options are also laid out before the start of your adventure, and The Unbound Nomad provides your party with a complete packing list to take all the wonder and worry out of preparing for the trip!
 
+
+## When to ride
+
+Check the NPS road status page and the Parkway's own pages before you ride, because facilities and closures change from season to season.
+
+## Closures and road status
+
+- The NPS road status page shows sections open with sporadic, short single-lane closures between mileposts 317 and 344, the Helene-repair area near Linville Falls and Little Switzerland. It also lists winter-weather closures from milepost 333.9 to 355.3 near Mount Mitchell.
+- The maximum speed limit is 45 mph, and it drops to 35 or 25 mph in some places.
+- There are 26 tunnels along the Parkway, one in Virginia and the rest in North Carolina, mostly south of Asheville. Clearances vary, so check tunnel heights if you are riding a tall bike or towing.
+- Helmets are required for operators and passengers. In North Carolina, the headlight must be on at all times when riding a motorcycle.
+
+## Fuel
+
+There are no fuel stations on the Parkway itself. The Parkway's directory lists gas and lodging near the route, so download it and plan fill-ups ahead.
+
+## Stops
+
+- Check which campgrounds, picnic areas, and visitor centers are open before you ride.
+- The Parkway has 200+ scenic overlooks, so plan your breaks in advance.
 
 ---
 
