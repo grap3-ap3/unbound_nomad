@@ -7,6 +7,7 @@ Category: Page
 Tags: Motorcycle rides, Ride finder
 Slug: ride-finder
 Status: published
+Order: 14
 
 Every ride post on The Unbound Nomad, grouped by the state it names in its title or description. Rides that do not name a state are listed under Other. Rides that cross several states appear under each state they name.
 
