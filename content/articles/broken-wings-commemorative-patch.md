@@ -122,4 +122,4 @@ If you ride, you already know someone this is for.
 
 ---
 
-*The Broken Wings Project is part of The Unbound Nomad. Questions? Reach out at [unboundnomad.com](https://www.unboundnomad.com).*
+*The Broken Wings Project is part of The Unbound Nomad. Questions? Reach out at [unboundnomad.com](https://unboundnomad.com).*

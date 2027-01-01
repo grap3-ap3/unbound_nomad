@@ -22,7 +22,7 @@ Phil Grimes
 **Contact**  
 
 - Email: unboundnomad@unboundnomad.com  
-- Website: https://www.unboundnomad.com  
+- Website: https://unboundnomad.com  
 
 ---
 
