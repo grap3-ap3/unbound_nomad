@@ -141,8 +141,8 @@ But it was the Oklahoma City National Memorial that stopped me. 168 chairs on a 
 
 <div style="display:flex;gap:0.5rem;margin:1rem 0;">
   <img src="{static}/images/rt66/p1/okcmemorial1.jpg" style="flex:1;min-width:0;object-fit:cover;" alt="Oklahoma City National Memorial">
-  <img src="{static}/images/rt66/p1/okcmemorial2.png" style="flex:1;min-width:0;object-fit:cover;" alt="Oklahoma City National Memorial chairs">
-  <img src="{static}/images/rt66/p1/okcmemorial3.png" style="flex:1;min-width:0;object-fit:cover;" alt="Oklahoma City National Memorial">
+  <img src="{static}/images/rt66/p1/okcmemorial2.jpg" style="flex:1;min-width:0;object-fit:cover;" alt="Oklahoma City National Memorial chairs">
+  <img src="{static}/images/rt66/p1/okcmemorial3.jpg" style="flex:1;min-width:0;object-fit:cover;" alt="Oklahoma City National Memorial">
 </div>
 
 ## Texas and New Mexico: The Sky Gets Bigger
@@ -177,7 +177,7 @@ Oatman is a mining ghost town in the Black Mountains where wild burros wander th
 
 <div style="display:flex;gap:0.5rem;margin:1rem 0;">
   <img src="{static}/images/rt66/p1/oatmanhotel.jpg" style="flex:1;min-width:0;object-fit:cover;" alt="Oatman Hotel">
-  <img src="{static}/images/rt66/p1/burro.png" style="flex:1;min-width:0;object-fit:cover;" alt="Wild burro in Oatman Arizona">
+  <img src="{static}/images/rt66/p1/burro.jpg" style="flex:1;min-width:0;object-fit:cover;" alt="Wild burro in Oatman Arizona">
 </div>
 
 ## California: The End of the Road
