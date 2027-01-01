@@ -115,7 +115,7 @@ Use it before every ride. Refine your setup. Roll out confident.
 
 <p style="margin-top:1.5rem;">
   <a href="https://unboundnomad.gumroad.com/l/cdjnca" target="_blank" class="un-btn">
-    View &amp; Download from the Unbound Nomad Store &rarr;
+    Get the Rider Readiness System - $19 &rarr;
   </a>
 </p>
 

@@ -89,6 +89,8 @@ The Broken Wings Project started with a simple observation: riders are lost ever
 
 The Broken Wings commemorative patch is that symbol.
 
+**[Order the Broken Wings patch - $14 shipped](https://square.link/u/S2o0DXon)**
+
 It's designed to be worn - on a vest, a jacket, a bag. It represents riders lost, and it's a reminder that the road demands respect. Every rider who wears one knows what it means. Every rider who sees one on someone else knows what it means. That's the point.
 
 The patch isn't a product in the conventional sense. It's a statement. And like most things worth doing, it took longer than expected to get right.

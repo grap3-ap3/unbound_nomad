@@ -172,7 +172,7 @@ Access the downloads here:
 
 **[Go to Rider Resources and Downloads →](/pages/resources.html)**
 
-**[View &amp; Download from the Unbound Nomad Store →](https://unboundnomad.gumroad.com/l/cdjnca)**
+**[Get the Rider Readiness System - $19 →](https://unboundnomad.gumroad.com/l/cdjnca)**
 
 ---
 

@@ -140,7 +140,7 @@ The Rider Readiness System - 2026 Touring Edition - is available now on Gumroad.
 
 **[Get the Rider Readiness System at unboundnomad.com](/pages/resources.html)**
 
-**[View &amp; Download from the Unbound Nomad Store →](https://unboundnomad.gumroad.com/l/cdjnca)**
+**[Get the Rider Readiness System - $19 →](https://unboundnomad.gumroad.com/l/cdjnca)**
 
 ---
 

@@ -7,6 +7,8 @@ Description: Book a motorcycle ride or concierge trip plan with The Unbound Noma
 
 Tell me what kind of ride you’re looking for. Bring the route or destination you want and I’ll plan the details, or tell me what you’re after and we’ll shape it together. I usually respond within 24 hours.
 
+Asking about a trip plan? The Road Map is $75, The Journey Plan is $150 and The Full-Throttle Plan is $250. [See what each includes](/pages/concierge-trip-planning.html).
+
 <!-- JOTFORM EMBED (spinner clears itself once the form loads; see theme_overrides/templates/base.html) -->
 <div class="un-embed-loading" data-watch="iframe[src*='form.jotform.com']"
      data-fallback="https://form.jotform.com/240327747576162">Loading the booking form…</div>

@@ -24,6 +24,8 @@ Instead of cramming everything into one rigid schedule, Micro-Adventures are off
   </a>
 </p>
 
+Want a route built for you instead? See [Concierge Trip Planning](/pages/concierge-trip-planning.html).
+
 Looking for ride posts by state? See the [Ride Finder by State](/pages/ride-finder.html) page.
 
 ---
