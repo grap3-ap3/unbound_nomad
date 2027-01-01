@@ -98,6 +98,35 @@ DEFAULT_PAGINATION = 5
 # Uncomment following line if you want document-relative URLs when developing
 RELATIVE_URLS = True
 
+# --- Email signup box placement ---
+def insert_mid(html, box, at=0.3):
+    """Insert box before the top-level h2/h3 (else after the paragraph) nearest `at` of the way down."""
+    import re
+    stack, heads, paras = [], [], []  # stack: True for a box the signup must not go inside
+    for m in re.finditer(r'<(/?)(div|ul|ol|table|blockquote|section|figure|h2|h3|p)\b[^>]*>', html):
+        close, tag = m.group(1), m.group(2)
+        if tag in ('h2', 'h3'):
+            if not close and not any(stack):
+                heads.append(m.start())
+        elif tag == 'p':
+            if close and not any(stack):
+                paras.append(m.end())
+        elif close:
+            if stack:  # posts may have stray closers
+                stack.pop()
+        else:
+            stack.append(tag != 'div' or 'style=' in m.group(0) or 'class=' in m.group(0))
+    low, high = 0.1 * len(html), 0.6 * len(html)
+    spots = [i for i in heads if low <= i <= high] or [i for i in paras if low <= i <= high]
+    # short post under a tall hero block: first spot after it
+    spots = spots or [i for i in paras + heads if low <= i < 0.9 * len(html)]
+    if not spots:
+        return html + box
+    i = min(spots, key=lambda i: abs(i - at * len(html)))
+    return html[:i] + box + html[i:]
+
+JINJA_FILTERS = {'insert_mid': insert_mid}
+
 # --- Email signup box wording ---
 # Fill these in to change the heading/intro on every signup box the templates add
 # (posts, home, gear, about, micro-adventures, Windy 9 guide). Empty = the standard wording.

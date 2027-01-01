@@ -69,6 +69,16 @@ Description: Rider resources and digital tools from The Unbound Nomad: route gui
 
 </div>
 
+## Stay in the Loop {: .un-h1-look }
+
+New resources, route guides, and tools get announced to the newsletter first - before anything shows up on the blog or social.
+
+No spam. No daily noise. Just the good stuff, when there's something worth sending.
+
+<div class="ml-embedded" data-form="Mpv8Be"></div>
+
+---
+
 ## Built From Real Miles
 
 Everything here was created from real-world riding experience.
@@ -143,16 +153,6 @@ Not a tourism brochure. Honest riding intel: full route profiles, difficulty rat
 <p style="margin-top:0.5rem;font-size:0.9rem;">
   <a href="/pages/windy9-guide.html">Learn more about the guide</a>
 </p>
-
----
-
-## Stay in the Loop {: .un-h1-look }
-
-New resources, route guides, and tools get announced to the newsletter first - before anything shows up on the blog or social.
-
-No spam. No daily noise. Just the good stuff, when there's something worth sending.
-
-<div class="ml-embedded" data-form="Mpv8Be"></div>
 
 ---
 

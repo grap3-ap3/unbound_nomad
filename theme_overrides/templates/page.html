@@ -29,9 +29,16 @@
       {% set signup_box %}{% include "partial/signup.html" %}{% endset %}
       {{ body|replace('<!-- signup -->', signup_box) if '<!-- signup -->' in body else body ~ signup_box }}
     {% else %}
-      {{ body }}
-      {% if page.slug in ['gear', 'about', 'micro-adventures', 'concierge-trip-planning', 'gift-certificates', 'guided-rides', 'rides'] %}
-        {% include "partial/signup.html" %}
+      {% if page.slug in ['gear', 'about', 'micro-adventures', 'concierge-trip-planning', 'gift-certificates', 'guided-rides', 'rides', 'motopin', 'ride-finder'] %}
+        {# mid-page #}
+        {% set signup_box %}{% include "partial/signup.html" %}{% endset %}
+        {{ body|insert_mid(signup_box) }}
+      {% else %}
+        {{ body }}
+        {# booking: below the booking step #}
+        {% if page.slug == 'booking' %}
+          {% include "partial/signup.html" %}
+        {% endif %}
       {% endif %}
     {% endif %}
     {% endblock %}

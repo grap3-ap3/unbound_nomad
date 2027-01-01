@@ -38,6 +38,8 @@ Description: Ohio's Windy 9 rider's guide: nine routes, about 800 miles of south
 
 ---
 
+<!-- signup -->
+
 <!-- Route Preview -->
 <section style="max-width:700px;margin:0 auto 3rem;">
   <h2>A Taste of What's Inside</h2>
@@ -68,7 +70,6 @@ Description: Ohio's Windy 9 rider's guide: nine routes, about 800 miles of south
   <p style="margin-top:1rem;font-size:0.88rem;color:#888;">Free download. No spam. Just good roads.</p>
   <p>More on the Windy 9: <a href="{filename}/articles/ohioswindy9.md">Ohio's Windy 9 Tour</a> and <a href="{filename}/articles/ohios-windy-9-riders-guide.md">Ohio's Windy 9: A Rider's Guide to Southeast Ohio's Greatest Roads</a></p>
 
-<!-- signup -->
 </section>
 
 ---

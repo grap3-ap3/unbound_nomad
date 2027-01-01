@@ -64,17 +64,19 @@
     </script>
   {% endif %}
 
-  <div>
-    {{ article.content|replace('<img ', '<img loading="lazy" decoding="async" ')|replace('<img loading="lazy" decoding="async" ', '<img ', 1)|replace('href="https://link.amazon/', 'rel="sponsored nofollow" href="https://link.amazon/') }}
-  </div>
-  {# Email signup: Rides, Blog and Resources posts. Never a second form if the post body already has one. #}
+  {# Email signup, mid-article: Rides, Blog and Resources posts. Never a second form if the post body already has one. #}
+  {% set body = article.content|replace('<img ', '<img loading="lazy" decoding="async" ')|replace('<img loading="lazy" decoding="async" ', '<img ', 1)|replace('href="https://link.amazon/', 'rel="sponsored nofollow" href="https://link.amazon/') %}
   {% if article.category|string in ['Rides', 'Blog', 'Resources'] and article.slug != 'impressum' and 'ml-embedded' not in article.content %}
     {% if article.category|string == 'Rides' %}
       {% set signup_heading = 'Get the next ride guide by email' %}
       {% set signup_intro = 'About twice a month: route guides, gear notes and trip dates, before they reach the blog. Unsubscribe any time.' %}
     {% endif %}
-    {% include "partial/signup.html" %}
+    {% set signup_box %}{% include "partial/signup.html" %}{% endset %}
+    {% set body = body|insert_mid(signup_box) %}
   {% endif %}
+  <div>
+    {{ body }}
+  </div>
   <div class="tag-cloud">
     <p>
       {% if article.tags %}

@@ -67,18 +67,17 @@
       {{ article.content }}
     {% endif %}
   </div>
+  {# Home and the main category pages: signup box after the first post #}
+  {% if loop.first and output_file in ['index.html', 'category/rides.html', 'category/blog.html', 'category/resources.html'] %}
+    <article>
+      {% include "partial/signup.html" %}
+    </article>
+  {% endif %}
   {% if not loop.last %}
   <hr />
   {% endif %}
 </article>
 {% endfor %}
-
-{# Home page only: category, tag and author lists reuse this template #}
-{% if output_file == 'index.html' %}
-  <article>
-    {% include "partial/signup.html" %}
-  </article>
-{% endif %}
 
 {% include "partial/pagination.html" %}
 
