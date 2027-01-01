@@ -136,6 +136,8 @@ If you have questions about preparing for a ride, gear, or conditions, I’m alw
 
 Before a long trip, the <a href="{filename}/pages/resources.md">Rider Readiness System</a> is a checklist system for packing and pre-ride checks.
 
+The gear that stays on my bike is listed on my [Gear page]({filename}/pages/gear.md).
+
 <p style="margin:1rem 0 1.25rem 0;">
   <a href="{filename}/pages/booking.md"
      style="display:inline-block; background-color:#660099; color:#3DA80A;

@@ -133,6 +133,8 @@ The best group rides I've been on didn't feel like an organized event. They felt
 
 Plan the ride. Ride the plan. Look out for each other.
 
+The gear that stays on my bike is listed on my [Gear page]({filename}/pages/gear.md).
+
 ---
 
 *Want someone to handle the planning so you can just show up and ride? That's exactly what [Guided Rides](/pages/guided-rides.html) are built for.*
