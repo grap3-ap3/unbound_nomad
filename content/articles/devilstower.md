@@ -20,7 +20,7 @@ Status: published
 ">
 
   <!-- Background Image -->
-  <img src="{static}/images/devilsTower.png"
+  <img src="{static}/images/devilsTower.jpg"
        alt="Devil's Tower Tour Hero"
        style="
          width:100%;

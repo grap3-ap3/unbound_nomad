@@ -10,7 +10,7 @@ Description: Meet Phil, the biker behind The Unbound Nomad. Two decades on two w
 <div style="max-width:1000px; margin:0 auto 2rem auto; display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center;">
 
   <div style="flex:0 0 260px; max-width:260px;">
-    <img src="{static}/images/crazyHorse.png"
+    <img src="{static}/images/crazyHorse.jpg"
          alt="Crazy Horse"
          style="width:100%; height:auto; border-radius:6px; box-shadow:0 6px 16px rgba(0,0,0,0.25); display:block; margin:0 auto; float:none !important;">
   </div>
@@ -75,12 +75,12 @@ And what I came back to was simple:
   <table style="margin:0 auto; border-collapse:collapse;">
     <tr>
       <td style="padding:0 10px;">
-        <img src="{static}/images/Accident1.png"
+        <img src="{static}/images/Accident1.jpg"
              alt="Purple motorcycle front fairing with a dark gouge where the paint and plastic were torn away"
              style="width:300px; height:200px; object-fit:cover; border-radius:6px; display:block; margin:0 auto; float:none !important;">
       </td>
       <td style="padding:0 10px;">
-        <img src="{static}/images/Accident2.png"
+        <img src="{static}/images/Accident2.jpg"
              alt="Purple motorcycle side cover with a dark gouge and scratches near the kickstand"
              style="width:300px; height:200px; object-fit:cover; border-radius:6px; display:block; margin:0 auto; float:none !important;">
       </td>
