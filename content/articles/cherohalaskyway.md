@@ -80,6 +80,14 @@ The Cherohala Skyway was completed in the fall of 1996 after planning and constr
 This road enthusiast’s dream connects Robbinsville, North Carolina with Tellico Plains, Tennessee. It can be desolate at night and extremely dangerous in the winter months. There are no facilities other than a couple of restrooms for the entire 41 miles so make sure you have enough gas to make the crossing. There is little evidence of civilization from views that rival or surpass any from the Blue Ridge Parkway.
 
 
+## Fuel
+
+There are no gas stations along the route. Food and fuel are available in Tellico Plains, Tennessee, so fill up before you head up.
+
+## Stops
+
+Restrooms along the route are limited, so use them before you start.
+
 ---
 
 ## Interested in This Ride?
