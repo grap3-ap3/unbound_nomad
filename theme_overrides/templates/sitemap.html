@@ -22,4 +22,9 @@
     <lastmod>{{ (a.modified or a.date).strftime('%Y-%m-%d') }}</lastmod>
   </url>
 {% endfor %}
+{% for c, cat_articles in categories %}
+  <url>
+    <loc>{{ SITEURL }}/{{ c.url }}</loc>
+  </url>
+{% endfor %}
 </urlset>

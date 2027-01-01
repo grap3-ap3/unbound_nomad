@@ -24,6 +24,8 @@ Instead of cramming everything into one rigid schedule, Micro-Adventures are off
   </a>
 </p>
 
+Looking for ride posts by state? See the [Ride Finder by State](/pages/ride-finder.html) page.
+
 ---
 
 ---
