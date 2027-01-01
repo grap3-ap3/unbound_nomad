@@ -263,7 +263,9 @@
     {% include "partial/footer.html" %}
   </main>
 
+  {% if article is not defined %}{# article pages get BlogPosting JSON-LD from article.html instead #}
   {% include "partial/jsonld.html" %}
+  {% endif %}
   {% include "partial/guages.html" %}
   {% include "partial/addthis.html" %}
   {% include "partial/matomo.html" %}

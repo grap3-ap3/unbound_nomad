@@ -10,6 +10,27 @@
 {% endfor %}
 {% endif %}
 
+{# schema.org BlogPosting JSON-LD. The generic Blog block in base.html is skipped on articles (see base.html). tojson keeps quotes and <> in titles from breaking the JSON. #}
+{% set _img = article.metadata.get('og_image') or article.metadata.get('cover') or article.metadata.get('featured_image') %}
+{% if not _img and 'src="' in article.content %}{% set _img = article.content.split('src="', 1)[1].split('"', 1)[0] %}{% endif %}
+{% set _img = _img or OG_DEFAULT_IMAGE %}
+{% if not _img.startswith('http') %}{% set _img = SITEURL ~ '/' ~ _img.lstrip('/') %}{% endif %}
+{% set _logo = SITELOGO or '' %}
+{% if _logo and not _logo.startswith('http') %}{% set _logo = SITEURL ~ '/' ~ _logo.lstrip('/') %}{% endif %}
+{% set _ld = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": article.title|striptags,
+  "description": article.summary|striptags|truncate(200, True, '...'),
+  "image": _img,
+  "datePublished": article.date.isoformat(),
+  "dateModified": (article.modified or article.date).isoformat(),
+  "author": {"@type": "Person", "name": article.author.name, "url": SITEURL ~ '/' ~ article.author.url},
+  "publisher": {"@type": "Organization", "name": SITENAME, "logo": {"@type": "ImageObject", "url": _logo}},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": SITEURL ~ '/' ~ article.url}
+} %}
+<script type="application/ld+json">{{ _ld|tojson }}</script>
+
 {% endblock %}
 
 {% block title %} &ndash; {{ article.title|striptags|escape }}{% endblock %}
