@@ -10,7 +10,7 @@ Description: The gear that stays on my bike and the mods I've made to it, from a
 
 *As an Amazon Associate I earn from qualifying purchases.*
 
-This is the gear that stays on my bike, and the mods I've made to it. I only list what I own and use. The mod links go straight to the maker. The saddlebag and antenna links go to Amazon, and each is marked "(Paid link, I earn a commission)": if you buy through one, I earn a small commission at no extra cost to you.
+This is the gear that stays on my bike, and the mods I've made to it. I only list what I own and use. The mod links go straight to the maker. The saddlebag, heated gear and antenna links go to Amazon, and each is marked "(Paid link, I earn a commission)": if you buy through one, I earn a small commission at no extra cost to you.
 
 ## In my saddlebags
 
@@ -58,6 +58,15 @@ Also in [Kemi Moto saddlebag liners](https://link.amazon/B06A0gsoZ) (Paid link, 
 *Boo-boo kit:* [pepto tablets](https://link.amazon/B0aB1G4SK) (Paid link, I earn a commission), [assorted bandages](https://link.amazon/B058GMmG1) (Paid link, I earn a commission), [alcohol prep wipes](https://link.amazon/B05Ji8IZK) (Paid link, I earn a commission), [iodine prep wipes](https://link.amazon/B04ET0zQh) (Paid link, I earn a commission), [triple antibiotic ointment](https://link.amazon/B0322k4Q8) (Paid link, I earn a commission), [gauze pads](https://link.amazon/B0iTMy54D) (Paid link, I earn a commission), [tweezers](https://link.amazon/B00eAJWGG) (Paid link, I earn a commission), [sting pads](https://link.amazon/B0h2rgeo9) (Paid link, I earn a commission).
 
 *Having a first aid kit is not the same as knowing how to use it. Take a first aid or Stop the Bleed class.*
+
+## Heated gear
+
+The Kemimoto heated gear I wear, with my sizes.
+
+- [Kemimoto heated vest](https://link.amazon/A03Dz4ER8) (Paid link, I earn a commission), size Large
+- [Kemimoto heated pants](https://link.amazon/A0gu5q3Ht) (Paid link, I earn a commission), size XL
+- [Kemimoto heated gloves](https://link.amazon/A0eFB4g77) (Paid link, I earn a commission), size XL
+- [Kemimoto heated socks](https://link.amazon/A0fqMdOtu) (Paid link, I earn a commission), size Large
 
 ## Mods on the Roadmaster
 
