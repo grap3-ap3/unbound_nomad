@@ -13,6 +13,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   {% if page in hidden_pages %}
   <meta name="robots" content="noindex, nofollow" />
+  {% elif output_file and (output_file.startswith('tag/') or (articles_page and articles_page.number > 1)) %}
+  <meta name="robots" content="noindex, follow" />
   {% else %}
   <meta name="robots" content="{{ ROBOTS }}" />
   {% endif %}
