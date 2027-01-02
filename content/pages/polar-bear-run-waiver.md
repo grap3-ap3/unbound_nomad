@@ -5,16 +5,12 @@ Date: 2026-12-09 12:00
 Author: The Unbound Nomad
 Category: Page
 Slug: polar-bear-run-waiver
-Status: published
-Description: The participant agreement, release and media release for the Polar Bear Run, Friday January 1, 2027. Read it before you sign up.
+Status: hidden
+Description: The participant agreement, release and media release for the Polar Bear Run, scheduled for Friday January 1, 2027.
 
 ## Polar Bear Run: Participant Agreement, Release and Media Release {: .un-h1-look }
 
 **PLEASE READ THIS ENTIRE DOCUMENT. IT AFFECTS YOUR LEGAL RIGHTS. BY AGREEING YOU GIVE UP THE RIGHT TO SUE FOR INJURY OR DAMAGE CAUSED BY ORDINARY NEGLIGENCE.**
-
-Read the full agreement below. Then check the box and type your full name on the signing form. Signing is required to ride.
-
-<iframe src="https://form.jotform.com/263424047056050" title="Polar Bear Run waiver signing form" width="100%" height="720" frameborder="0" style="border:0;max-width:100%;"></iframe>
 
 **THE UNBOUND NOMAD LLC AND PHIL GRIMES**
 **POLAR BEAR RUN: PARTICIPANT AGREEMENT, RELEASE OF LIABILITY AND MEDIA RELEASE**
@@ -82,7 +78,3 @@ The Unbound Nomad will photograph, film and record the Run and may use what it r
 I HAVE READ THIS ENTIRE AGREEMENT. I UNDERSTAND THAT I AM GIVING UP LEGAL RIGHTS, INCLUDING THE RIGHT TO SUE FOR ORDINARY NEGLIGENCE. I AM AGREEING FREELY. I AM AT LEAST 18 YEARS OLD.
 
 *Signature: the name typed on the form, with the date and time the form records.*
-
----
-
-Questions? Reply to the email you get after you sign up, or see the [Polar Bear Run page](/pages/polar-bear-run.html).
